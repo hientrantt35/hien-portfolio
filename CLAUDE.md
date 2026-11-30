@@ -14,3 +14,6 @@ Static site (plain HTML + CSS, no build step), deployed on Vercel. Preview local
 - Case study images come from `uploads/`; slots without an image use `.field.missing` with what is needed.
 - Copy: don't invent metrics or results; Hien notices AI-sounding copy (avoid lists of three, repeated sentence shapes).
 - Hien writes in Vietnamese or English: reply in the language of her latest message.
+
+## Artifact preview
+The V3 pages are also published as a claude.ai artifact for design review: slug `ba5d0773-3a06-4e26-a37e-b781fd108669` (https://claude.ai/artifact/Q1kZ2CCqX9Ps4hiJuyuSXz). Republish the changed files to the same slug (publish_files, mode patch) instead of making a new artifact. `about.html` is not in the artifact.
