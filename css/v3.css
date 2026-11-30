@@ -252,6 +252,64 @@ img.phone{aspect-ratio:375/812;width:auto;object-fit:cover;object-position:top;b
 @media (max-width:1023px){.w2-fig,.w4-fig{grid-column:1 / -1}}
 .rows p.label{margin-top:0;font-size:12px;line-height:16px;color:var(--cap)}
 
+/* one field holding a sequence of screens (Aeon pick-up flow) */
+.field.flow{height:auto;padding:56px 48px;gap:16px;align-items:flex-start}
+.flow-step{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:16px}
+.field .flow-step img.phone{width:100%;max-width:200px;height:auto;max-height:none}
+.flow-step .label{text-align:center;color:var(--ink)}
+.flow-arrow{flex:none;align-self:center;margin-top:-32px;font-family:var(--voice);font-size:28px;color:var(--olive)}
+@media (max-width:1023px){
+  .field.flow{display:grid;grid-template-columns:1fr 1fr;gap:24px 16px;padding:24px}
+  .flow-arrow{display:none}
+}
+
+/* case-study heroes rebuilt from the old site */
+.hero-field.combo{gap:0}
+.hero-field.combo .laptop{width:min(760px,60%);position:relative;z-index:1}
+.hero-field.combo .laptop .scr img{width:100%;height:auto}
+.hero-field.combo img.phone{height:440px;position:relative;z-index:2;box-shadow:0 24px 48px rgba(35,29,22,.18)}
+.hero-field.combo .p-left{margin-right:-72px;transform:translateY(64px)}
+.hero-field.combo .p-right{margin-left:-72px;transform:translateY(-40px)}
+/* one phone that plays like a screen recording */
+.hero-field .phone-mock.vid{height:480px;flex:none;margin-left:-88px;transform:translateY(40px);z-index:2;box-shadow:0 24px 48px rgba(35,29,22,.22)}
+.vf{opacity:0;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:linear}
+.vf1{animation-name:vF1,vScroll;animation-timing-function:linear,ease-in-out}
+.vf2{animation-name:vF2}.vf3{animation-name:vF3}.vf4{animation-name:vF4}.vf5{animation-name:vF5}
+@keyframes vF1{0%,35%{opacity:1}37%,98%{opacity:0}100%{opacity:1}}
+@keyframes vF2{0%,35%{opacity:0}37%,51%{opacity:1}53%,100%{opacity:0}}
+@keyframes vF3{0%,51%{opacity:0}53%,67%{opacity:1}69%,100%{opacity:0}}
+@keyframes vF4{0%,67%{opacity:0}69%,83%{opacity:1}85%,100%{opacity:0}}
+@keyframes vF5{0%,83%{opacity:0}85%,98%{opacity:1}100%{opacity:0}}
+@keyframes vScroll{0%,3%{object-position:50% 0}31%,36%{object-position:50% 100%}40%,100%{object-position:50% 0}}
+@media (prefers-reduced-motion:reduce){.vf{animation:none}.vf1{opacity:1}}
+@media (max-width:1023px){.hero-field .phone-mock.vid{height:66%;margin-left:-32px;transform:translateY(12px);border-width:6px;border-radius:24px}}
+/* drawn devices, closer to the real thing: thin bezel, true corners, Dynamic Island, MacBook hinge */
+.phone-mock{border-width:7px;border-radius:44px;box-shadow:0 0 0 1.5px #5A5046}
+.phone-mock::after{content:"";position:absolute;top:1.8%;left:50%;transform:translateX(-50%);width:30%;height:3.4%;background:var(--ink);border-radius:999px;z-index:5}
+.hero-field .phone-mock.vid{box-shadow:0 0 0 1.5px #5A5046,0 24px 48px rgba(35,29,22,.22)}
+.laptop .scr{border-width:8px;border-bottom-width:10px;border-radius:14px 14px 0 0}
+.laptop .base{position:relative;height:12px;width:116%;margin-left:-8%;border-radius:2px 2px 14px 14px;background:linear-gradient(#3A3229,var(--ink))}
+.laptop .base::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:14%;height:5px;background:#5A5046;border-radius:0 0 6px 6px}
+@media (max-width:1023px){.hero-field .phone-mock.vid{border-width:5px;border-radius:28px}}
+.hero-field.collage{gap:32px}
+.photo-col{display:flex;flex-direction:column;gap:24px;flex:none}
+.photo{width:220px;height:240px;background:var(--kraft);object-fit:cover}
+.photo.tall{height:320px}
+.photo.missing{display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;color:#A6402F;font-weight:500;font-size:13px;line-height:18px;border:1.5px dashed #C9A89A}
+@media (max-width:1023px){
+  .hero-field.combo .laptop{width:68%}
+  .hero-field.combo img.phone{height:62%}
+  .hero-field.combo .p-left{margin-right:-24px;transform:translateY(16px)}
+  .hero-field.combo .p-right{margin-left:-24px;transform:translateY(-12px)}
+  .photo-col{display:none}
+}
+
+/* scroll reveal (only when JS is on and motion is allowed): block wipes up, then screens rise in one by one */
+.js-reveal .rv{clip-path:inset(100% 0 0 0);transition:clip-path .8s cubic-bezier(.7,0,.2,1)}
+.js-reveal .rv.in{clip-path:inset(0 0 0 0)}
+.js-reveal .rv > *{opacity:0;translate:0 32px;transition:opacity .6s ease,translate .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.45s + var(--i,0) * .12s)}
+.js-reveal .rv.in > *{opacity:1;translate:0 0}
+
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
 /* ---------- Project covers: devices that keep moving (from the old site, restyled) ---------- */
