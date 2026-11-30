@@ -64,9 +64,9 @@
       <nav class="cs-menu" aria-label="Case study">
         <ol>
           <li><a class="on" href="#overview">Overview</a></li>
-          <li><a href="#moment-1">Moment 1: Safeguards</a></li>
-          <li><a href="#moment-2">Moment 2: Two-step menu</a></li>
-          <li><a href="#moment-3">Moment 3: The “I’m here” button</a></li>
+          <li><a href="#moment-1">Moment 1: The “I’m here” button</a></li>
+          <li><a href="#moment-2">Moment 2: Safeguards</a></li>
+          <li><a href="#moment-3">Moment 3: Two-step menu</a></li>
           <li><a href="#shipped">What shipped</a></li>
           <li><a href="#looking-back">Looking back</a></li>
         </ol>
@@ -77,6 +77,27 @@
       </section>
 
       <section class="chapter" id="moment-1">
+        <div class="story">
+          <h2>The real problem wasn’t the button. It was the queue.</h2>
+          <p>The client requested an “I’m here” button on the e-ticket to trigger F&amp;B preparation upon arrival. However, without a reliable arrival signal, customers could trigger orders too early or by mistake, while adding location technology wasn’t feasible within the timeline.</p>
+          <p>I shifted the focus from detecting arrival to reducing counter queues. Instead, I proposed a QR-based flow: customers scan their e-ticket on arrival, receive a queue number on the electronic board, and collect their order when it’s ready.</p>
+        </div>
+        <ol class="steps" style="list-style:none;padding:0">
+          <li class="step"><span class="label">01</span><b>Book seats</b><p>The customer books their seats.</p></li>
+          <li class="step"><span class="label">02</span><b>Add food &amp; drinks</b><p>They add F&amp;B to the booking.</p></li>
+          <li class="step key"><span class="label">03 · Key step</span><b>QR on the e-ticket</b><p>Scanned on arrival at the cinema.</p></li>
+          <li class="step key"><span class="label">04 · Key step</span><b>Queue number</b><p>Shown on the electronic board.</p></li>
+          <li class="step"><span class="label">05</span><b>Pick up</b><p>At the counter when the number is ready.</p></li>
+        </ol>
+        <div class="bracket"><div>These two steps replaced the “I’m here” button: customers see their place in line, and the kitchen gets a real arrival signal.</div></div>
+        <div class="out fields">
+          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787160580197-0.png" alt="E-ticket with per-seat tickets and QR codes"><img class="phone" src="../uploads/pasted-1787160598243-0.png" alt="Add-ons tab with the F&amp;B collection QR"></div><figcaption class="label">Key step · e-ticket with collection QR</figcaption></figure>
+          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787277044231-0.png" alt="Pick up now: scan the QR at the theatre"></div><figcaption class="label">Key step · scan → queue number on the board</figcaption></figure>
+          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787276960400-0.png" alt="My orders, pick-up tab with orders to collect"></div><figcaption class="label">Pick up · My orders, pick-up tab</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="moment-2">
         <div class="story">
           <h2>Designing safeguards around a decision I argued against</h2>
           <p>When a business decision is fixed, the UX can still reduce ambiguity and misuse around it. When a service enters a new market, assumptions about customer behavior can come with it. One example was how discounted ticket categories should be handled.</p>
@@ -93,7 +114,7 @@
         </div>
       </section>
 
-      <section class="chapter" id="moment-2">
+      <section class="chapter" id="moment-3">
         <div class="story">
           <h2>Fitting a two-step menu into a flat system</h2>
           <p>A flow that reads well on paper still has to fit the system that will run it. When the data can’t take the shape the design assumes, the design is what moves.</p>
@@ -109,30 +130,6 @@
         </div>
       </section>
 
-      <section class="chapter" id="moment-3">
-        <div class="story">
-          <h2>Asking what the “I’m here” button was for</h2>
-          <p>Sometimes a feature request describes the symptom rather than the underlying problem. So the question isn’t whether to build it. It’s what the request is trying to solve.</p>
-        </div>
-        <div class="rows">
-          <div><p class="label">What the client asked</p><p>Add an “I’m here” button directly on the e-ticket, letting customers self-trigger the kitchen to start preparing their F&amp;B order on arrival.</p></div>
-          <div><p class="label">What pushed back</p><p>Customers could trigger preparation too early, and the button could be tapped by accident. The system had no reliable arrival signal without adding location technology, and the client was working within a tight implementation timeline.</p></div>
-          <div><p class="label">What I designed</p><p>The underlying problem wasn’t knowing when a customer had arrived. It was the long queues at the concession counter. So I proposed a flow built on what customers can see: a QR code on the e-ticket, scanned on arrival for a queue number on the electronic board, and pickup at the counter when the number is ready.</p></div>
-        </div>
-        <ol class="steps" style="list-style:none;padding:0">
-          <li class="step"><span class="label">01</span><b>Book seats</b><p>The customer books their seats.</p></li>
-          <li class="step"><span class="label">02</span><b>Add food &amp; drinks</b><p>They add F&amp;B to the booking.</p></li>
-          <li class="step key"><span class="label">03 · Key step</span><b>QR on the e-ticket</b><p>Scanned on arrival at the cinema.</p></li>
-          <li class="step key"><span class="label">04 · Key step</span><b>Queue number</b><p>Shown on the electronic board.</p></li>
-          <li class="step"><span class="label">05</span><b>Pick up</b><p>At the counter when the number is ready.</p></li>
-        </ol>
-        <div class="bracket"><div>These two steps replaced the “I’m here” button: customers see their place in line, and the kitchen gets a real arrival signal.</div></div>
-        <div class="out fields">
-          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787160580197-0.png" alt="E-ticket with per-seat tickets and QR codes"><img class="phone" src="../uploads/pasted-1787160598243-0.png" alt="Add-ons tab with the F&amp;B collection QR"></div><figcaption class="label">Key step · e-ticket with collection QR</figcaption></figure>
-          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787277044231-0.png" alt="Pick up now: scan the QR at the theatre"></div><figcaption class="label">Key step · scan → queue number on the board</figcaption></figure>
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787276960400-0.png" alt="My orders, pick-up tab with orders to collect"></div><figcaption class="label">Pick up · My orders, pick-up tab</figcaption></figure>
-        </div>
-      </section>
 
       <section class="chapter" id="shipped">
         <div class="story">
