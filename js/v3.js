@@ -1,3 +1,54 @@
+// Phone viewport: each screen sits in a 375x812 window. The status bar (and a fixed
+// bottom bar, set with data-bot = its height in 375px units) stay put while the rest scrolls.
+(function(){
+  document.querySelectorAll('.field img.phone').forEach(function(img){
+    var w = document.createElement('div'); w.className = 'screen';
+    img.parentNode.insertBefore(w, img); w.appendChild(img);
+    function layer(cls){
+      var c = document.createElement('img'); c.src = img.getAttribute('src'); c.alt = '';
+      c.setAttribute('aria-hidden', 'true'); c.className = 's-fix ' + cls; w.appendChild(c); return c;
+    }
+    layer('s-top');
+    if (img.dataset.bot) layer('s-bot').style.aspectRatio = '375 / ' + img.dataset.bot;
+    function check(){
+      if (!img.hasAttribute('data-still') && img.naturalHeight / img.naturalWidth > 812 / 375 + 0.02) w.classList.add('long');
+    }
+    if (img.complete) check(); else img.addEventListener('load', check);
+  });
+})();
+
+// Home hook: words rise one by one out of their own line, then "listening?" gets a joy underline.
+(function(){
+  var h = document.querySelector('.hook');
+  if (!h || h.children.length) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var text = h.textContent.trim(), words = text.split(/\s+/);
+  h.setAttribute('aria-label', text);
+  // accent on the last word: it leans into a slant and warms to olive (option D)
+  h.innerHTML = words.map(function(w, i){
+    var s = '<span class="w' + (i === words.length - 1 ? ' last' : '') + '" aria-hidden="true" style="--d:' + (i * 0.07).toFixed(2) + 's"><span>' + w + '</span></span>';
+    return i === words.length - 1 ? '<span class="lw">' + s + '</span>' : s;
+  }).join(' ');
+  h.dataset.u = 'd';
+  document.documentElement.classList.add('js-hook');
+  document.documentElement.style.setProperty('--hook-end', (words.length * 0.07 + 0.5).toFixed(2) + 's');
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ h.classList.add('in'); }); });
+})();
+
+// Marker highlight for other pages: wrap words in <mark class="mark">…</mark>.
+// The stroke paints in when it scrolls into view (shows at once without JS or with reduced motion).
+(function(){
+  var marks = document.querySelectorAll('.mark');
+  if (!marks.length) return;
+  var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (still || !('IntersectionObserver' in window)) { marks.forEach(function(m){ m.classList.add('in'); }); return; }
+  document.documentElement.classList.add('js-mark');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -15% 0px' });
+  marks.forEach(function(m){ io.observe(m); });
+})();
+
 // Scroll reveal: the color block rises first, then the screens inside it.
 // Never leaves content hidden: anything inside the viewport shows at once, the rest
 // shows as it scrolls in. Uses plain scroll checks (not IntersectionObserver), so in
