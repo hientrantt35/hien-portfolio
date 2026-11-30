@@ -64,9 +64,9 @@
       <nav class="cs-menu" aria-label="Case study">
         <ol>
           <li><a class="on" href="#overview">Overview</a></li>
-          <li><a href="#moment-1">Moment 1: The “I’m here” button</a></li>
-          <li><a href="#moment-2">Moment 2: Safeguards</a></li>
-          <li><a href="#moment-3">Moment 3: Two-step menu</a></li>
+          <li><a href="#moment-1">Moment 1: Safeguards</a></li>
+          <li><a href="#moment-2">Moment 2: Two-step menu</a></li>
+          <li><a href="#moment-3">Moment 3: The “I’m here” button</a></li>
           <li><a href="#shipped">What shipped</a></li>
           <li><a href="#looking-back">Looking back</a></li>
         </ol>
@@ -76,7 +76,42 @@
         <p>Aeon Entertainment Vietnam, part of Japan’s Aeon Group cinema chain, was preparing to open the brand’s first cinema in Vietnam. I owned UX design and project coordination, with three weeks for UX and visual design. This isn’t a story about the ideal flow. It’s about three moments where the design had to work within real constraints.</p>
       </section>
 
+
       <section class="chapter" id="moment-1">
+        <div class="story">
+          <h2>Designing safeguards around a decision I argued against</h2>
+          <p>When a business decision is fixed, the UX can still reduce ambiguity and misuse around it. When a service enters a new market, assumptions about customer behavior can come with it. One example was how discounted ticket categories should be handled.</p>
+        </div>
+        <div class="rows">
+          <div><p class="label">Initial design</p><p>I proposed removing self-declared discounts and using standard rates with in-person ID verification, to reduce the risk of misuse in the Vietnam market.</p></div>
+          <div><p class="label">What pushed back</p><p>The client chose to keep self-selection, to preserve booking speed and consistency across the chain.</p></div>
+          <div><p class="label">What I designed</p><p>Rather than keep pushing for a structural change, I designed safeguards within the chosen model: clearer guidelines for each discount category, and an explicit policy reminder before users completed the selection. Booking stayed fast, and the eligibility rules became more visible.</p></div>
+        </div>
+        <div class="out fields">
+          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275307939-0.png" alt="Select rates for your seats"></div><figcaption class="label">01 · Select rates</figcaption></figure>
+          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275326137-0.png" alt="Rate categories with eligibility guidelines"></div><figcaption class="label">02 · Category guidelines</figcaption></figure>
+          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275344687-0.png" alt="Make sure your tickets match: policy reminder"></div><figcaption class="label">03 · Policy reminder</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="moment-2">
+        <div class="story">
+          <h2>Fitting a two-step menu into a flat system</h2>
+          <p>A flow that reads well on paper still has to fit the system that will run it. When the data can’t take the shape the design assumes, the design is what moves.</p>
+        </div>
+        <div class="rows">
+          <div><p class="label">Initial design</p><p>Size and flavor as two separate steps, for lower cognitive load: choose the size first, then the flavor and its price.</p></div>
+          <div><p class="label">What pushed back</p><p>The legacy POS and inventory system only holds a flat list of items. It can’t nest one choice inside another, and changing the system wasn’t possible in the time we had.</p></div>
+          <div><p class="label">What I designed</p><p>I collapsed the two steps into one list of pre-combined options (size + flavor + price), then made up for it in the interface: options grouped so they still read as size, then flavor; the price difference shown next to each option (e.g. +18,000đ); and the base combination set as the default, so most users finish in one tap.</p></div>
+        </div>
+        <div class="out fields">
+          <figure class="w2-fig"><div class="field process w2 missing">Missing · before: two steps, size → flavor<span>Needs the client’s initial design or a redraw</span></div><figcaption class="label">Before · two steps: size → flavor</figcaption></figure>
+          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787160499205-0.png" alt="Flattened combo options with price differences"></div><figcaption class="label">After · one list, price difference on each option</figcaption></figure>
+        </div>
+      </section>
+
+
+      <section class="chapter" id="moment-3">
         <div class="story">
           <h2>The real problem wasn’t the button. It was the queue.</h2>
           <p>The client requested an “I’m here” button on the e-ticket to trigger F&amp;B preparation upon arrival. However, without a reliable arrival signal, customers could trigger orders too early or by mistake, while adding location technology wasn’t feasible within the timeline.</p>
@@ -96,40 +131,6 @@
           <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787276960400-0.png" alt="My orders, pick-up tab with orders to collect"></div><figcaption class="label">Pick up · My orders, pick-up tab</figcaption></figure>
         </div>
       </section>
-
-      <section class="chapter" id="moment-2">
-        <div class="story">
-          <h2>Designing safeguards around a decision I argued against</h2>
-          <p>When a business decision is fixed, the UX can still reduce ambiguity and misuse around it. When a service enters a new market, assumptions about customer behavior can come with it. One example was how discounted ticket categories should be handled.</p>
-        </div>
-        <div class="rows">
-          <div><p class="label">Initial design</p><p>I proposed removing self-declared discounts and using standard rates with in-person ID verification, to reduce the risk of misuse in the Vietnam market.</p></div>
-          <div><p class="label">What pushed back</p><p>The client chose to keep self-selection, to preserve booking speed and consistency across the chain.</p></div>
-          <div><p class="label">What I designed</p><p>Rather than keep pushing for a structural change, I designed safeguards within the chosen model: clearer guidelines for each discount category, and an explicit policy reminder before users completed the selection. Booking stayed fast, and the eligibility rules became more visible.</p></div>
-        </div>
-        <div class="out fields">
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275307939-0.png" alt="Select rates for your seats"></div><figcaption class="label">01 · Select rates</figcaption></figure>
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275326137-0.png" alt="Rate categories with eligibility guidelines"></div><figcaption class="label">02 · Category guidelines</figcaption></figure>
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/pasted-1787275344687-0.png" alt="Make sure your tickets match: policy reminder"></div><figcaption class="label">03 · Policy reminder</figcaption></figure>
-        </div>
-      </section>
-
-      <section class="chapter" id="moment-3">
-        <div class="story">
-          <h2>Fitting a two-step menu into a flat system</h2>
-          <p>A flow that reads well on paper still has to fit the system that will run it. When the data can’t take the shape the design assumes, the design is what moves.</p>
-        </div>
-        <div class="rows">
-          <div><p class="label">Initial design</p><p>Size and flavor as two separate steps, for lower cognitive load: choose the size first, then the flavor and its price.</p></div>
-          <div><p class="label">What pushed back</p><p>The legacy POS and inventory system only holds a flat list of items. It can’t nest one choice inside another, and changing the system wasn’t possible in the time we had.</p></div>
-          <div><p class="label">What I designed</p><p>I collapsed the two steps into one list of pre-combined options (size + flavor + price), then made up for it in the interface: options grouped so they still read as size, then flavor; the price difference shown next to each option (e.g. +18,000đ); and the base combination set as the default, so most users finish in one tap.</p></div>
-        </div>
-        <div class="out fields">
-          <figure class="w2-fig"><div class="field process w2 missing">Missing · before: two steps, size → flavor<span>Needs the client’s initial design or a redraw</span></div><figcaption class="label">Before · two steps: size → flavor</figcaption></figure>
-          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/pasted-1787160499205-0.png" alt="Flattened combo options with price differences"></div><figcaption class="label">After · one list, price difference on each option</figcaption></figure>
-        </div>
-      </section>
-
 
       <section class="chapter" id="shipped">
         <div class="story">
