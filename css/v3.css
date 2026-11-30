@@ -87,12 +87,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 .tile.light:hover{background:#fff}
 
 /* ---------- Homepage hero ---------- */
-.hero{padding:120px 0 var(--s-change)}
+.hero{padding:clamp(40px,14vh,144px) 0 var(--s-change)}
 .hero .in{grid-column:2 / 11}
-.hook{font-family:var(--voice);font-weight:700;font-size:120px;line-height:.88;letter-spacing:-.03em}
-.hook em{font-style:italic}
-.statement{margin-top:56px;max-width:900px;font-family:var(--voice);font-size:36px;line-height:44px;letter-spacing:-.005em}
-.hero .tiles{margin-top:56px}
+/* the hero must fit one screen: type follows both width and height */
+.hook{font-family:var(--voice);font-weight:700;font-size:min(120px,8vw,12vh);line-height:.88;letter-spacing:-.03em}
+.statement{margin-top:clamp(32px,5vh,56px);max-width:900px;font-family:var(--voice);font-size:min(36px,4.4vh);line-height:1.22;letter-spacing:-.005em}
+.hero .tiles{margin-top:clamp(32px,5vh,56px)}
 
 /* ---------- Works (homepage) ---------- */
 .works-title{font-weight:500;font-size:20px;line-height:28px;margin-bottom:56px}
@@ -202,7 +202,6 @@ img.phone{aspect-ratio:375/812;width:auto;object-fit:cover;object-position:top;b
 
 /* ---------- Responsive ---------- */
 @media (max-width:1279px){
-  .hook{font-size:96px}
   .foot h2{font-size:112px}
   .cs-title h1{font-size:80px}
   .foot .guide{width:320px;height:320px}
@@ -211,6 +210,7 @@ img.phone{aspect-ratio:375/812;width:auto;object-fit:cover;object-position:top;b
   .nav ul{gap:20px;font-size:14px}
   .logo span{display:none}
   .hero{padding-top:64px}
+  .statement{font-size:24px;line-height:32px}
   .hero .in{grid-column:1 / -1}
   .hook{font-size:56px;line-height:.92}
   .statement{font-size:24px;line-height:32px;margin-top:32px}
@@ -257,3 +257,5 @@ img.phone{aspect-ratio:375/812;width:auto;object-fit:cover;object-position:top;b
 .w1-fig .field,.w2-fig .field,.w4-fig .field{width:100%}
 @media (max-width:1023px){.w2-fig,.w4-fig{grid-column:1 / -1}}
 .rows p.label{margin-top:0;font-size:12px;line-height:16px;color:var(--cap)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
