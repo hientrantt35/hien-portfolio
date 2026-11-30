@@ -514,3 +514,27 @@ img.phone{box-shadow:0 12px 32px rgba(35,29,22,.12)}
   .ab-close h2{font-size:44px}
   .ab-bar{margin-top:96px}
 }
+
+/* ---------- Device frames (reference: Hien's iPhone mockup) — pages with body.devices ----------
+   Thin warm-metal rim, black bezel, Dynamic Island, side buttons, a soft floor shadow.
+   The metal is mixed from the palette so no new colour is added. */
+.devices{--metal:color-mix(in srgb,var(--ink) 72%,var(--coffee))}
+.devices .field .device{position:relative;flex:none;box-sizing:border-box;height:100%;max-height:440px;aspect-ratio:390/846;padding:3.4%;background:var(--ink);border-radius:15% / 7%;box-shadow:0 0 0 2px var(--metal),0 0 0 3px color-mix(in srgb,var(--metal) 60%,var(--page))}
+.devices .field .device .screen{width:100%;height:100%;max-width:none;max-height:none;aspect-ratio:auto;border-radius:12% / 5.6%;box-shadow:none}
+.devices .field .device::before{content:"";position:absolute;z-index:6;top:5%;left:50%;transform:translateX(-50%);width:30%;height:3.6%;border-radius:999px;background:var(--ink)}
+.devices .field .device::after{content:"";position:absolute;z-index:-1;left:10%;right:10%;bottom:-7%;height:4%;border-radius:50%;background:radial-gradient(closest-side,rgba(35,29,22,.32),transparent);filter:blur(3px)}
+.devices .device .btn{position:absolute;width:3px;background:var(--metal);border-radius:2px}
+.devices .device .b1{left:-4px;top:17%;height:4%}
+.devices .device .b2{left:-4px;top:25%;height:8%}
+.devices .device .b3{left:-4px;top:35%;height:8%}
+.devices .device .b4{right:-4px;top:28%;height:12%}
+.devices .field .flow-step .device{width:100%;max-width:236px;height:auto;max-height:none}
+.devices .field.w1 .device{width:100%;height:auto;max-height:none}
+.devices .field .device .s-fix{border-radius:0}
+.devices .field:has(.device){overflow:visible}
+/* hero phone: same rim and island */
+.devices .phone-mock{border-color:var(--ink);box-shadow:0 0 0 2px var(--metal),0 0 0 3px color-mix(in srgb,var(--metal) 60%,var(--page)),0 28px 48px rgba(35,29,22,.22)!important}
+@media (max-width:1023px){
+  .devices .field .device{height:auto;width:100%;max-width:200px;max-height:none}
+  .devices .field .flow-step .device{max-width:170px}
+}

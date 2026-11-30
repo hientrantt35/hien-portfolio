@@ -4,6 +4,12 @@
   document.querySelectorAll('.field img.phone').forEach(function(img){
     var w = document.createElement('div'); w.className = 'screen';
     img.parentNode.insertBefore(w, img); w.appendChild(img);
+    // Pages marked .devices get a real phone body around the screen: rim, bezel, island, side buttons.
+    if (document.body.classList.contains('devices')) {
+      var d = document.createElement('div'); d.className = 'device';
+      w.parentNode.insertBefore(d, w); d.appendChild(w);
+      ['b1','b2','b3','b4'].forEach(function(b){ var i = document.createElement('i'); i.className = 'btn ' + b; i.setAttribute('aria-hidden','true'); d.appendChild(i); });
+    }
     function layer(cls){
       var c = document.createElement('img'); c.src = img.getAttribute('src'); c.alt = '';
       c.setAttribute('aria-hidden', 'true'); c.className = 's-fix ' + cls; w.appendChild(c); return c;
