@@ -17,7 +17,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="index.html"><b>HT</b><span>Product Designer</span></a>
+    <a class="logo" href="index.html"><b>HT</b></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html#work">Work</a></li>
@@ -29,100 +29,53 @@
   </div>
 </header>
 
-<main>
-  <!-- 1 · The name reveal (the homepage saves it for here), 12 col -->
-  <section class="ab-title wrap grid12">
-    <div class="ab-intro">
-      <p class="label">About me</p>
-      <h1>Xin chào, I’m&nbsp;Hien.</h1>
-      <p class="lead">Living in Japan, I was continuously amazed by how everyday products reflected such thoughtful care for customers. Those moments sparked my interest in design, and eventually in UX.</p>
+<main class="about">
+  <!-- 1 · Intro: the name, the story in three short paragraphs, a photo album -->
+  <section class="ab-intro wrap grid12">
+    <div class="ab-text">
+      <h1>Xin chào,<br>I’m Hien.</h1>
+      <p>I studied Japanese and later worked in Japan. Everyday products there showed so much care for the people using them, and that’s where my interest in design began.</p>
+      <p>My start in design was working as a project coordinator. I worked between designers, engineers and clients. Being that close to design made me want to make the decisions myself.</p>
+      <p>Since 2022 I’ve designed for Honda Vietnam and Aeon. Now I’m in New York for a master’s in human-centered design, and next <span class="todo">[Hien: what’s next]</span></p>
     </div>
-    <figure class="ab-portrait"><img src="uploads/about-portrait.webp" alt="Portrait of Hien Tran"></figure>
+    <div class="ab-album field missing">Missing · a photo album<span>A few photos from Japan, Saigon and New York</span></div>
   </section>
 
-  <!-- 2 · The story, told across the counter: one question per place, 5 col -->
-  <div class="ab-story wrap">
-    <section class="grid5 ab-beat">
-      <p class="ab-place label">Japan</p>
-      <div class="story">
-        <h2>Where did the listening start?</h2>
-        <p>I studied Japanese and later worked in Japan, where my experience at a staffing agency taught me to listen closely to people’s needs, including what they don’t always say. I then moved into IT, where I became curious about how technology shapes everyday experiences.</p>
-      </div>
-    </section>
-
-    <section class="grid5 ab-beat">
-      <p class="ab-place label">Japan → Vietnam</p>
-      <div class="story">
-        <h2>Why move into design?</h2>
-        <p>As a project coordinator at a design company, first in Japan, then after moving back to my home country, I worked at the intersection of designers, engineers, and clients across cultures. Being close to the design process made me want to move from coordinating design to making design decisions myself. That became my turning point toward UX.</p>
-      </div>
-    </section>
-
-    <section class="grid5 ab-beat">
-      <p class="ab-place label">Every project</p>
-      <div class="story">
-        <h2>What is it like to work with me?</h2>
-        <p>Every project brings different clients and stakeholders. I make sure each of them is heard, and that everyone knows where things stand.</p>
-      </div>
-    </section>
-
-    <section class="grid5 ab-beat">
-      <p class="ab-place label">New York</p>
-      <div class="story">
-        <h2>What now?</h2>
-        <p>Now I’m doing a master’s in Human-Centered Design in New York.</p>
-        <div class="field missing ab-missing">Missing · what you care about now, and what you want next<span>Hien to write one or two lines</span></div>
-      </div>
-    </section>
-  </div>
-
-  <!-- 3 · Other people's words -->
-  <section class="ab-words wrap">
-    <h2 class="works-title">words from ex-coworkers</h2>
-    <div class="ab-quotes">
-      <figure>
-        <blockquote>“Hien is motivated by unknown fields rather than afraid of them, and she can research and present solutions proactively.”</blockquote>
-        <figcaption><b>Makoto Kishino</b><span>Former Senior UX Designer, FOURDIGIT Inc.</span></figcaption>
-      </figure>
-      <figure>
-        <blockquote>“Her ability to communicate and work across teams is exceptional, and she brings a positive energy that uplifts everyone around her.”</blockquote>
-        <figcaption><b>Phan Vannareth</b><span>Former Technical Consultant, FOURDIGIT Vietnam</span></figcaption>
-      </figure>
+  <!-- 2 · The short version: works, cols 1–4 label, cols 5–12 list -->
+  <section class="ab-row wrap grid12">
+    <h2 class="label">Works</h2>
+    <div class="ab-content">
+      <ol class="history">
+        <li><span class="yr">2025</span><span class="what">Aeon Beta, cinema website</span><span class="role">UX Designer</span></li>
+        <li><span class="yr">2023</span><span class="what">My Honda+, app UX improvement</span><span class="role">UX Designer</span></li>
+        <li><span class="yr">2022–2023</span><span class="what">Honda Vietnam: app UI, hospitality, digital communication</span><span class="role">UX Designer Assistant</span></li>
+        <li><span class="yr">2021</span><span class="what">Aeon Money site</span><span class="role">IT Communicator, Japanese–Vietnamese</span></li>
+      </ol>
+      <a class="arrow-link" href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Full resume <span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></a>
     </div>
   </section>
 
-  <!-- 4 · Projects and skills, kept short: the full history is in the resume -->
-  <section class="ab-list wrap">
-    <h2 class="works-title">projects</h2>
-    <ol class="exp">
-      <li><span class="yr">2025/7</span><span class="what"><b>Aeon Entertainment Vietnam</b> · Website UX design</span><span class="role">UX Designer</span><a href="work/aeon-case-study.html">Case study →</a></li>
-      <li><span class="yr">2023/9</span><span class="what"><b>Honda Vietnam</b> · App UX improvement</span><span class="role">UX Designer</span><a href="work/honda-case-study.html">Case study →</a></li>
-      <li><span class="yr">2023/5</span><span class="what"><b>Honda Vietnam</b> · Digital communication</span><span class="role">UX Designer Assistant</span><span></span></li>
-      <li><span class="yr">2022/6</span><span class="what"><b>Honda Vietnam</b> · Hospitality improvement</span><span class="role">UX Designer Assistant</span><span></span></li>
-      <li><span class="yr">2022/6</span><span class="what"><b>Honda Vietnam</b> · App UI revamp</span><span class="role">UX Designer Assistant</span><span></span></li>
-      <li><span class="yr">2021/6</span><span class="what"><b>Aeon Money site</b> · Bridge communicator</span><span class="role">IT Communicator (Japanese ↔ Vietnamese)</span><span></span></li>
-    </ol>
-
-    <h2 class="works-title ab-skills-title">skills</h2>
-    <dl class="skills">
-      <div><dt>Research</dt><dd>Online surveys, user interviews, competitor analysis, usability testing, tree and A/B testing</dd></div>
-      <div><dt>Structure</dt><dd>Information architecture, user flows, wireframes, coded prototypes with AI tools</dd></div>
-      <div><dt>Interface</dt><dd>Responsive web and mobile UI, design systems</dd></div>
-      <div><dt>Collaboration</dt><dd>UX workshop planning and facilitation, research synthesis, project management</dd></div>
-    </dl>
+  <!-- 3 · Other voices -->
+  <section class="ab-row wrap grid12">
+    <h2 class="label">From people I worked with</h2>
+    <div class="ab-content voices">
+      <figure><blockquote>“Hien is motivated by unknown fields rather than afraid of them.”</blockquote><figcaption>Makoto Kishino, Former Senior UX Designer, FOURDIGIT Inc.</figcaption></figure>
+      <figure><blockquote>“She brings a positive energy that uplifts everyone around her.”</blockquote><figcaption>Phan Vannareth, Former Technical Consultant, FOURDIGIT Vietnam</figcaption></figure>
+    </div>
   </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <h2>Pull up<br>a stool.</h2>
-    <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
-    <div class="tiles">
-      <a class="tile light" href="mailto:rachelh0723@gmail.com">Email me <span class="ar" aria-hidden="true">→</span></a>
-      <a class="tile light ext" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">LinkedIn <span class="ar" aria-hidden="true">↗</span></a>
+<!-- 4 · Quiet footer (About only): pull up a stool -->
+<footer class="ab-foot wrap">
+  <div class="ab-close">
+    <h2>Pull up a stool.</h2>
+    <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá/condensed milk coffee on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
+    <div class="ab-actions">
+      <a class="pill" href="mailto:rachelh0723@gmail.com">Email me</a>
+      <a class="text-link" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">or find me on LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="base"><span>© 2026 Hien Tran</span><a href="#top">Back to top ↑</a></div>
   </div>
+  <div class="ab-bar"><span>© 2026 Hien Tran</span><a href="#top">Back to top ↑</a></div>
 </footer>
 
 <script src="js/v3.js"></script>
