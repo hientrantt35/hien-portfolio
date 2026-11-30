@@ -17,6 +17,30 @@
   });
 })();
 
+// Home: a reload always opens on the hero. (Clicking "my works" used to leave #work in the URL,
+// and the browser also restores the last scroll spot, so a reload landed on the projects.)
+// Arriving from a case study via index.html#work still jumps to the projects as intended.
+(function(){
+  if (!document.querySelector('.hook')) return;
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  if (nav && nav.type === 'reload') {
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    window.scrollTo(0, 0);
+    // the browser restores the old spot around the load event, so reset once more after it
+    window.addEventListener('load', function(){ setTimeout(function(){ window.scrollTo(0, 0); }, 0); });
+  }
+  // in-page links scroll smoothly without writing the #hash into the URL
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var t = document.querySelector(a.getAttribute('href'));
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+})();
+
 // Home hook: words rise one by one out of their own line, then "listening?" gets a joy underline.
 (function(){
   var h = document.querySelector('.hook');
@@ -32,6 +56,9 @@
   h.dataset.u = 'd';
   document.documentElement.classList.add('js-hook');
   document.documentElement.style.setProperty('--hook-end', (words.length * 0.07 + 0.5).toFixed(2) + 's');
+  // "listening?" leans only after everything else has landed: last word up (~1.5s),
+  // statement and buttons faded in (~1.9s), then a short breath
+  document.documentElement.style.setProperty('--lean-at', (words.length * 0.07 + 0.5 + 0.95).toFixed(2) + 's');
   requestAnimationFrame(function(){ requestAnimationFrame(function(){ h.classList.add('in'); }); });
 })();
 

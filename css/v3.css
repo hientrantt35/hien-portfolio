@@ -85,6 +85,42 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 .tile.ext:hover .ar{transform:translate(3px,-3px)}
 .tile.light{background:var(--page);color:var(--ink)}
 .tile.light:hover{background:#fff}
+/* one CTA system: primary = solid pill (same as About's .pill), secondary = outline pill */
+.tile{width:auto;height:56px;gap:20px;padding:0 24px 0 28px;border-radius:999px;font-size:16px}
+.tile .ar{font-size:20px}
+.hero .tile + .tile{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.hero .tile + .tile:hover{background:var(--ink);color:var(--page)}
+.foot .tile + .tile{background:transparent;color:var(--page);box-shadow:inset 0 0 0 1.5px rgba(244,239,230,.55)}
+.foot .tile + .tile:hover{background:var(--page);color:var(--ink)}
+@media (max-width:1023px){.tile{width:100%}}
+/* the hook may wrap to 3, 4 or 5 lines depending on the screen; balance keeps the lines even
+   so no line is left with a single short word */
+.hook{text-wrap:balance}
+/* echo of the hook: once "listening?" has leaned, "I pay attention" warms to the same olive (no slant) */
+.statement .pa{transition:color .8s ease}
+.js-hook .hero:has(.hook.in) .statement .pa{color:var(--olive);transition-delay:calc(var(--lean-at,2.1s) + .9s)}
+/* case-study hero with project facts on the left (cols 1–3) and the device block on the right (cols 4–12) */
+.hero-split{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--gutter);margin-top:80px;align-items:stretch}
+.hero-split .hero-field{grid-column:4 / 13;margin-top:0}
+.hero-split .hero-field.combo .laptop{width:min(760px,66%)}
+/* phone at a real-world scale next to a 13" laptop, tucked in at the corner rather than covering the screen */
+.hero-split .hero-field .phone-mock.vid{height:330px;margin-left:-44px;transform:translateY(64px);border-width:6px;border-radius:36px}
+@media (max-width:1023px){.hero-split .hero-field .phone-mock.vid{height:52%;margin-left:-20px;transform:translateY(20px);border-width:4px;border-radius:20px}}
+.hero-split .hero-field.collage{gap:24px}
+.hero-split .hero-field.collage .photo{width:170px;height:200px}
+.hero-split .hero-field.collage .photo.tall{height:280px}
+.hero-split .hero-field.collage img.phone{height:480px}
+/* no rules, one steady 32px rhythm; the hero block takes the facts' height so both columns start and end together */
+.facts-side{grid-column:1 / 4;margin:0;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.facts-side dt{font-weight:500;font-size:12px;line-height:16px;letter-spacing:.06em;text-transform:uppercase;color:var(--cap)}
+.facts-side dd{margin:4px 0 0;font-size:16px;line-height:24px;color:var(--body);white-space:pre-line}
+@media (max-width:1023px){
+  .hero-split{display:flex;flex-direction:column;margin-top:40px}
+  .hero-split .hero-field{order:1}
+  .facts-side{order:2;display:grid;grid-template-columns:1fr 1fr;gap:24px var(--gutter);margin-top:40px}
+  .hero-split .hero-field.combo .laptop{width:68%}
+}
+@media (max-width:1023px){.hook{font-size:min(56px,12.5vw)}}
 
 /* ---------- Homepage hero ---------- */
 .hero{padding:clamp(40px,14vh,144px) 0 var(--s-change)}
@@ -112,18 +148,19 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;o
 /* joy on hover: the yellow blooms out from the centre with a little bounce, the arrow
    zips out and comes back, and a few joy sparks pop around the circle */
 .arrow{position:relative;isolation:isolate}
-.arrow::before{content:"";position:absolute;inset:-1.5px;z-index:-1;border-radius:50%;background:var(--ink);transform:scale(0);transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.arrow::before{content:"";position:absolute;inset:-1.5px;z-index:-1;border-radius:50%;background:var(--joy);transform:scale(0);transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
 .arrow::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;pointer-events:none;opacity:0;box-shadow:0 -36px 0 var(--ink),31px -18px 0 -1px var(--ink),31px 18px 0 var(--ink),0 36px 0 -1px var(--ink),-31px 18px 0 var(--ink),-31px -18px 0 -1px var(--ink)}
-.card:hover .arrow{background:transparent;border-color:var(--ink);color:var(--page)}
-/* the whole title frame: joy blooms out of the arrow and fills the caption plate under the cover */
-.card .meta{position:relative;isolation:isolate;overflow:hidden;margin-top:0;padding:24px;border-radius:0 0 14px 14px}
-.card .meta::before{content:"";position:absolute;z-index:-1;right:24px;top:50%;width:48px;height:48px;margin-top:-24px;border-radius:50%;background:var(--joy);transform:scale(0);transition:transform .6s cubic-bezier(.5,0,.15,1)}
-.card:hover .meta::before{transform:scale(28)}
-.card .type{transition:color .3s}
-.card:hover .type{color:var(--ink)}
+.card:hover .arrow{background:transparent;border-color:var(--joy)}
+.card:hover .arrow::after{animation:none}
+/* project tag as a small pill; on hover it is the one other place the joy lands */
+.card .type{display:inline-flex;align-items:center;gap:8px;padding:3px 12px 3px 10px;border:1px solid var(--border);border-radius:999px;background:var(--page);font-weight:500;font-size:13px;line-height:20px;color:var(--body);transition:background .35s,border-color .35s,color .35s}
+.card .type::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--olive);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+a.card:hover .type{background:var(--joy);border-color:var(--joy);color:var(--ink)}
+a.card:hover .type::before{background:var(--ink);transform:scale(1.35)}
 .card h3{transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
-.card:hover h3{transform:translateX(6px)}
-@media (max-width:1023px){.card .meta{padding:16px}.card .meta::before{right:16px}}
+a.card:hover h3{transform:translateX(4px)}
+.card .soon{display:inline-flex;align-items:center;gap:6px}
+.card .soon::before{content:"";width:6px;height:6px;border-radius:50%;border:1.5px solid var(--cap)}
 .card:hover .arrow::before{transform:scale(1)}
 .card:hover .arrow::after{animation:joyBurst .6s ease-out .12s}
 .card:hover .arrow svg{animation:arrowZip .6s cubic-bezier(.5,0,.2,1)}
@@ -385,10 +422,10 @@ img.phone{box-shadow:0 12px 32px rgba(35,29,22,.12)}
 .mark::before{content:"";position:absolute;z-index:-1;left:-.14em;right:-.12em;bottom:-.04em;height:.7em;background:var(--joy);opacity:.9;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M8 34 C 46 24, 96 30, 148 22 S 262 20, 318 25 S 384 17, 395 27 C 391 37, 398 45, 391 55 C 397 63, 389 71, 393 79 C 336 86, 262 79, 196 86 S 70 81, 12 88 C 5 76, 13 66, 4 56 C 11 48, 2 41, 8 34 Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 100' preserveAspectRatio='none'%3E%3Cpath d='M8 34 C 46 24, 96 30, 148 22 S 262 20, 318 25 S 384 17, 395 27 C 391 37, 398 45, 391 55 C 397 63, 389 71, 393 79 C 336 86, 262 79, 196 86 S 70 81, 12 88 C 5 76, 13 66, 4 56 C 11 48, 2 41, 8 34 Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;transform:rotate(-1.6deg);clip-path:inset(0 100% 0 0);transition:clip-path .75s cubic-bezier(.5,0,.3,1) .2s}
 .mark.in::before,html:not(.js-mark) .mark::before{clip-path:inset(0 0 0 0)}
 /* D · no line: the word leans into italic and warms to olive */
-.hook[data-u="d"] .w.last > span{transition:transform .9s cubic-bezier(.2,.75,.2,1) var(--d),color .6s ease var(--hook-end)}
+.hook[data-u="d"] .w.last > span{transition:transform .9s cubic-bezier(.2,.75,.2,1) var(--d),color .6s ease var(--lean-at,2.4s)}
 .hook.in[data-u="d"] .w.last > span{color:var(--olive)}
 /* the lean is a smooth slant on the whole word (outside its rise mask, so nothing gets clipped) */
-.hook[data-u="d"] .lw{transform-origin:0 100%;transition:transform .8s cubic-bezier(.3,.7,.2,1) var(--hook-end)}
+.hook[data-u="d"] .lw{transform-origin:0 100%;transition:transform .8s cubic-bezier(.3,.7,.2,1) var(--lean-at,2.4s)}
 .hook.in[data-u="d"] .lw{transform:skewX(-11deg)}
 @media (prefers-reduced-motion:reduce){.mark::before{transition:none}}
 .js-hook .hero .statement,.js-hook .hero .tiles{opacity:0;translate:0 16px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.7,.2,1)}
