@@ -34,7 +34,7 @@ a{color:inherit;text-decoration:none}
 .heroline{position:absolute;left:139rem;top:214rem;width:814rem;font:700 64rem/1 "Host Grotesk";letter-spacing:-.03em;color:var(--ink)}
 .heroline em{font-style:italic}
 .herosub{position:absolute;left:139rem;top:438rem;width:520rem;font:400 20rem/1.6 "Be Vietnam Pro";color:var(--body)}
-.cue{position:absolute;left:699rem;top:906rem;font:500 14rem/20rem "Be Vietnam Pro";letter-spacing:.02em;color:var(--navy);border-bottom:1rem solid var(--hair);padding-bottom:4rem}
+.cue{position:absolute;left:min(50%, 50vw);top:min(906rem, calc(100svh - 28rem - 36px));transform:translateX(-50%);white-space:nowrap;font:500 14rem/20rem "Be Vietnam Pro";letter-spacing:.02em;color:var(--navy);border-bottom:1rem solid var(--hair);padding-bottom:4rem}
 .cue span{display:inline-block;animation:nudge 1.8s var(--ease) infinite}
 @keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateY(4rem)}}
 
@@ -43,18 +43,20 @@ a{color:inherit;text-decoration:none}
 .sec{position:relative;width:1512rem;height:1078rem;flex:none;transform-origin:50% 50%}
 .idx-label{position:absolute;left:168rem;top:370rem;font-size:13rem}
 .idx{position:absolute;left:158rem;top:400rem;width:176rem;list-style:none;z-index:3}
-.idx li{border-top:1rem solid var(--hair)}
+.idx li{border:0}
 .idx button{all:unset;cursor:pointer;position:relative;display:flex;align-items:center;gap:12rem;padding:12rem 10rem;width:100%;box-sizing:border-box}
-.idx button::before{content:"";position:absolute;inset:5rem 0;background:var(--lime);border-radius:2rem;opacity:0;transition:opacity .45s var(--ease)}
-.idx li.on button::before{opacity:1}
+.idx button::before{display:none}
 .idx .n,.idx .l{position:relative}
 .idx button:focus-visible{outline:2rem solid var(--ink);outline-offset:2rem}
-.idx .n{font:400 18rem/1 "Host Grotesk";min-width:22rem;color:var(--cap);transition:color .3s var(--ease)}
-.idx .l{font:500 13rem/1.33 "Be Vietnam Pro";letter-spacing:.06em;color:var(--cap);transition:color .3s var(--ease)}
+.idx .n{font:400 18rem/1.5 "Host Grotesk";min-width:22rem;color:var(--ink);transition:color .3s var(--ease)}
+.idx .l{font:500 13rem/1.33 "Be Vietnam Pro";letter-spacing:.06em;color:var(--ink);transition:color .3s var(--ease)}
 .idx li.on .n,.idx li.on .l{color:var(--ink)}
 .idx button:hover .l{color:var(--ink)}
 .dot{width:10rem;height:10rem;border-radius:50%;background:var(--lime);border:1rem solid var(--ink);flex:none}
 .idx .dot{display:none}
+.blob{position:absolute;display:block;pointer-events:none;background:url(../img/home/blob_lg.png) center/100% 100% no-repeat;transition:transform .6s cubic-bezier(.65,0,.35,1)}
+.iblob{left:146rem;top:410rem;width:68rem;height:31rem;z-index:2;transform:translateY(calc(var(--k,0) * 51rem)) rotate(-39deg)}
+.fblob{left:-25.5rem;top:5rem;width:28rem;height:13rem;background-image:url(../img/home/blob_sm.png);transform:rotate(-135deg)}
 
 .ovals{display:none}
 .ov{position:absolute;border-radius:50%;transition:opacity .5s var(--ease)}
@@ -69,23 +71,24 @@ a{color:inherit;text-decoration:none}
 .title .row{display:flex;align-items:center;justify-content:space-between;gap:14rem;white-space:nowrap}
 .title .row.solo{justify-content:flex-start}
 .tagrow{margin-top:10rem;justify-content:flex-start!important}
-.tag{font:500 12rem/1.3 "Be Vietnam Pro";letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:var(--lime);border-radius:999rem;padding:4rem 10rem;flex:none}
-.intro{position:absolute;left:454rem;top:396rem;width:288rem;font:400 18rem/1.55 "Be Vietnam Pro";color:var(--body)}
-.attrs{position:absolute;left:454rem;top:584rem;width:288rem}
+.tag{font:500 12rem/1.3 "Be Vietnam Pro";letter-spacing:.04em;text-transform:uppercase;color:var(--ink);background:#cdfc7a;border-radius:999rem;padding:4rem 10rem;flex:none;line-height:20rem}
+.col{position:absolute;left:426rem;top:370rem;width:343rem;display:flex;flex-direction:column;align-items:flex-start;gap:44rem}
+.intro{width:328rem;font:400 18rem/1.55 "Be Vietnam Pro";color:var(--body)}
+.attrs{position:relative;width:343rem}
+.attr:last-of-type{margin-bottom:0}
 .attr{position:relative;margin-bottom:18rem}
 .attr .cap{font-size:13rem}
-.attr .cap{display:inline-block;position:relative;isolation:isolate;padding:3rem 7rem;margin:0 0 4rem -7rem;transition:color .3s var(--ease)}
-.attr .cap::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--lime);border-radius:2rem;clip-path:inset(0 100% 0 0);transition:clip-path .38s cubic-bezier(.55,0,.75,.3)}
-.attr.on .cap::before{clip-path:inset(0 0 0 0);transition:clip-path .6s cubic-bezier(.65,0,.35,1)}
+.attr .cap{display:inline-block;position:relative;isolation:isolate;padding:3rem 7rem;margin:0 0 4rem 0;color:var(--ink);transition:color .3s var(--ease)}
+.attr .cap::before{display:none}
 .lbl .txt{display:inline-block;clip-path:inset(0 100% 0 0);transition:clip-path .3s cubic-bezier(.55,0,.75,.3)}
 .lbl .blk{position:absolute;left:4rem;right:4rem;top:4rem;bottom:4rem;background:#e6e0d4;border-radius:1rem;transform-origin:100% 50%;transition:transform .3s cubic-bezier(.55,0,.75,.3)}
 .panel.in .lbl .txt{clip-path:inset(0 0 0 0);transition:clip-path .5s cubic-bezier(.65,0,.35,1) var(--d)}
 .panel.in .lbl .blk{transform:scaleX(0);transition:transform .5s cubic-bezier(.65,0,.35,1) var(--d)}
-.attr p{font:400 18rem/1.45 "Be Vietnam Pro";color:var(--ink)}
+.attr p{font:400 18rem/1.45 "Be Vietnam Pro";color:var(--ink);padding-left:7rem}
 .attr .dot{display:none;position:absolute;left:-20rem;top:4rem;opacity:0;transform:scale(.4);transition:opacity .25s var(--ease),transform .35s var(--ease)}
 .attr.on .dot{opacity:1;transform:none}
 .attr.on .cap{color:var(--ink)}
-.attrs .pill{margin-top:14rem}
+.col .pill{margin-top:0}
 .pill.soon,.pill.soon:hover{background:var(--hair);color:var(--cap);cursor:default}
 
 .stage{position:absolute;left:862rem;top:200rem;width:492rem;height:616rem;perspective:1700rem;z-index:1}

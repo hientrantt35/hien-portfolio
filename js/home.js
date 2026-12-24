@@ -49,12 +49,13 @@ P.forEach((p,i)=>{
   };
   const ph = mk('ph'); ph.setAttribute('aria-hidden','true'); const t = mk('ink');
   pn.append(ph, t);
-  pn.appendChild(el('p','intro',p.intro));
+  const col = el('div','col');
+  col.appendChild(el('p','intro',p.intro));
   const a = el('div','attrs');
   p.attrs.forEach(([l,v],k)=>{ const d = el('div','attr'); d.innerHTML = `<span class="dot"></span><span class="cap lbl" style="--d:${(.28+k*.08).toFixed(2)}s"><i class="blk"></i><span class="txt">${l}</span></span><p>${v}</p>`; a.appendChild(d); });
-  const c = p.cta ? el('span','pill soon',p.cta) : el('a','pill','View case study'); if (!p.cta) c.href = p.href || '#'; a.appendChild(c);
-  pn.appendChild(a); $('#panels').appendChild(pn);
-  p.panel = pn; p.title = t; p.attrEls = [...a.querySelectorAll('.attr')];
+  const c = p.cta ? el('span','pill soon',p.cta) : el('a','pill','View case study'); if (!p.cta) c.href = p.href || '#'; a.appendChild(el('i','blob fblob'));
+  col.append(a, c); pn.appendChild(col); $('#panels').appendChild(pn);
+  p.panel = pn; p.title = t; p.attrEls = [...a.querySelectorAll('.attr')]; p.fblob = a.querySelector('.fblob');
   /* ovals */
   p.ovEls = p.ovals.map(([col,x,y,w,h])=>{ const o = el('div','ov'); Object.assign(o.style,{background:col,left:x+'rem',top:y+'rem',width:w+'rem',height:h+'rem',opacity:0}); $('#ovals').appendChild(o); return o; });
   /* stage layer + turning device */
@@ -66,6 +67,7 @@ P.forEach((p,i)=>{
   D.appendChild(sp); L.appendChild(D); $('#stage').appendChild(L);
   p.layer = L; p.spin = sp;
 });
+const iblob = el('i','blob iblob'); $('#sec').appendChild(iblob);
 const edge = el('div','edge'); $('#stage').appendChild(edge);
 
 function queueFor(a){
@@ -117,8 +119,11 @@ function render(p){
   edge.style.opacity = w>0 ? Math.sin(Math.PI*w).toFixed(3) : 0;
   const quad = Math.min(3, Math.floor(step*4 + 1e-6));
   P[i].attrEls.forEach((a,k)=>a.classList.toggle('on', k===quad));
+  P[i].fblob.style.transform = `translateY(${P[i].attrEls[quad].offsetTop}px) rotate(-135deg)`;
+  if (n!==i) P[n].fblob.style.transform = 'rotate(-135deg)';
   P[n].attrEls.forEach((a,k)=>{ if (n!==i) a.classList.toggle('on', k===0); });
   [...$('#idx').children].forEach((li,k)=>li.classList.toggle('on', k===active));
+  iblob.style.setProperty('--k', active);
   if (qFor !== active){ queueFor(active); qFor = active; }
   const qd = w>0 ? Math.abs(Math.cos(Math.PI*w)) : 1;
   [...$('#queue').children].forEach(e=>{ e.style.opacity = (e.dataset.op*qd).toFixed(3); });
