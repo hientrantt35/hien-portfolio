@@ -10,7 +10,7 @@ const P = [
   attrs:[['Role','UX design, project coordination'],['Team','1 service design consultant, 1 UX designer (me), 2 UI designers'],['Timeline','6/2025 – 7/2025 (Shipped 10/2025)'],['Platform','Website']],
   dev:{type:'laptop',x:60,y:223,w:526,h:323}, q:{type:'laptop',w:110},
   ovals:[['#f7c4ff',373,390,521,273],['#bbfb4c',-70,203,382,173]]},
- {key:'upwell', idx:'UPWELL', lines:['Upwell'], tagLine:1, tag:'Course-based project',
+ {key:'upwell', href:'work/upwell-case-study.html', idx:'UPWELL', lines:['Upwell'], tagLine:1, tag:'Course-based project',
   intro:'Turning the evening scroll into time with real people. An iOS app concept for young adults who lose their evenings to the feed.',
   attrs:[['Role','Research, UX and UI design, prototyping, testing'],['Team','Solo project'],['Timeline','October – December 2026'],['Platform','iOS concept']],
   dev:{type:'phone',x:206,y:202,w:217,h:447}, q:{type:'phone'},
@@ -23,8 +23,8 @@ const P = [
 ];
 const N = P.length;
 const S = 492/648; /* card art shown at 76 % */
-const DUR = 5.4;            /* seconds per project */
-const R_END = .78, T0 = 1 - .6/DUR; /* turn ends at 78 %, wipe takes the last 0.6 s, same as the heading reveal */
+const DUR = 4.2;            /* seconds per project */
+const R_END = .78, T0 = 1 - .5/DUR; /* turn ends at 78 %, wipe takes the last 0.5 s, same as the heading reveal */
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = s => document.querySelector(s);
 const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };

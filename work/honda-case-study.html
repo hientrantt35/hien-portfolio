@@ -3,204 +3,211 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My Honda+ — Hien Tran, UX Designer</title>
+<title>My Honda+ — Hien Tran</title>
+<meta name="claude:search" content="A designer's portfolio page with a bold hero of tilted lime, cyan and magenta brushed ovals and ribbons on a light grey ground, navy type, and phone and laptop mockups of client work. Part of a three-page portfolio site: home with featured projects, a cinema website case study, and an about page.">
 <meta name="description" content="Improving the everyday UX of My Honda+ through research-driven redesign.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://hien-portfolio-dusky.vercel.app/work/honda-case-study.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="My Honda+ — Hien Tran">
 <meta property="og:description" content="Improving the everyday UX of My Honda+ through research-driven redesign.">
-<meta property="og:image" content="https://hien-portfolio-dusky.vercel.app/uploads/og/honda.png">
+<meta property="og:image" content="https://hien-portfolio-dusky.vercel.app/uploads/og/home.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="../fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/v3.css">
+<link rel="stylesheet" href="../css/v4.css">
 </head>
-<body id="top">
-
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="../index.html"><b>HT</b><span>UX Designer</span></a>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="../index.html#work">Work</a></li>
-        <li><a href="../about.html">About</a></li>
-        <li><a href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Resume</a></li>
-        <li><a href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.4 21.5h5.16V9.04H2.4V21.5zM9.9 9.04h4.95v1.7h.07c.69-1.24 2.37-2.55 4.88-2.55 5.22 0 6.18 3.3 6.18 7.6v5.71h-5.15v-5.06c0-1.21-.02-2.76-1.75-2.76-1.75 0-2.02 1.31-2.02 2.67v5.15H9.9V9.04z"/></svg></a></li>
-      </ul>
-    </nav>
-  </div>
+<body class="cs honda">
+<div class="cs-hero">
+  <header class="site-nav">
+  <a class="brand" href="../index.html" aria-label="Hien Tran, home">
+    <span class="mark" aria-hidden="true"><img class="m1" src="../img/v4/7aba74a76d042236.svg" alt=""><img class="m2" src="../img/v4/83e0dac33cfafb69.svg" alt=""><img class="m3" src="../img/v4/6e487eb78cb28822.svg" alt=""></span><b>Hien Tran</b>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a class="nav-link" href="../index.html#work" aria-current="page">Work</a>
+    <a class="nav-link" href="../about.html">About</a>
+    <a class="nav-link" href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    <a class="pill" href="mailto:rachelh0723@gmail.com">Contact</a>
+  </nav>
 </header>
-
-<main>
-  <!-- 1 · Title area, 12 col -->
-  <section class="cs-title wrap">
-    <div class="grid12">
-      <p class="label">Client project</p>
-      <h1>Improving the everyday UX of My Honda+ through research-driven redesign</h1>
-    </div>
-    <div class="hero-split">
-    <dl class="facts-side">
-      <div><dt>Client</dt><dd>Honda Vietnam</dd></div>
-      <div><dt>Timeline</dt><dd>9/2023 – 12/2023</dd></div>
-      <div><dt>My role</dt><dd>UX design, project coordination</dd></div>
-      <div><dt>Design team</dt><dd>1 senior UX designer
-1 UX designer (me)
-1 UI designer</dd></div>
-      <div><dt>Shipped</dt><dd>4/2024</dd></div>
-      <div><dt>Platform</dt><dd>Mobile app</dd></div>
-    </dl>
-    <div class="hero-field collage">
-      <div class="photo-col">
-        <div class="photo missing">Missing · riders at a street crossing</div>
-        <div class="photo tall missing">Missing · Cub by blue shutters</div>
-      </div>
-      <img class="phone" src="../uploads/HO-001-01%20-%202.png" alt="My Honda+ home screen with the vehicle card">
-      <img class="phone" src="../uploads/1-1978986c.png" alt="Add vehicle: choose how to register the VIN">
-      <div class="photo-col">
-        <div class="photo tall missing">Missing · Honda splash on a phone</div>
-        <div class="photo missing">Missing · Hanoi traffic under red flags</div>
-      </div>
-    </div>
-    </div>
-  </section>
-
-  <!-- 3–4 · Overview + case study, 5 col. Col 1 = fixed menu -->
-  <div class="cs-body wrap">
-    <div class="grid5">
-      <nav class="cs-menu" aria-label="Case study">
-        <ol>
-          <li><a class="on" href="#overview">Overview</a></li>
-          <li><a href="#heuristic">Heuristic Analysis</a></li>
-          <li><a href="#testing">Testing</a></li>
-          <li><a href="#findings">Findings</a></li>
-          <li><a href="#direction">Improvement direction</a></li>
-          <li><a href="#designing">Designing</a></li>
-          <li><a href="#testing-again">Testing</a></li>
-          <li><a href="#looking-back">Looking back</a></li>
-        </ol>
-      </nav>
-
-      <section class="chapter overview" id="overview">
-        <p>My Honda+ is Honda Vietnam’s official app for vehicle owners. I led the UX work from research through validation, working with a senior UX designer, a UI designer and the client team, to make the app’s features easier to understand and use.</p>
-      </section>
-
-      <section class="chapter" id="heuristic">
-        <div class="story">
-          <h2>Walking through the app</h2>
-          <p>The app already offered a lot: service booking, warranty and inspection history, dealer search. But many owners couldn’t tell how these features worked, or what would happen after they tapped something.</p>
-          <p>Before talking to any owner, we reviewed the app ourselves. A UX designer, a visual designer, a frontend developer and I logged the issues we found in the key flows. I pulled the log together and turned it into questions to test.</p>
-        </div>
-        <figure class="out">
-          <div class="fields"><div class="field process w4"><img class="doc" src="../uploads/pasted-1787237640104-0.png" alt="Heuristic analysis issue log"></div></div>
-          <figcaption class="label">Issue log from the team review → questions to test</figcaption>
-        </figure>
-      </section>
-
-      <section class="chapter" id="testing">
-        <div class="story">
-          <h2>Testing with owners</h2>
-          <p>Those questions became 8 tasks. I moderated the sessions with 8 owners and tracked how many could finish each task on their own.</p>
-          <p>Adding a vehicle, the first thing a new owner does in the app, was where things fell apart. Nobody finished it smoothly, and half couldn’t finish it without help. The My Vehicle page and the Favorite, Follow and Like buttons also left people unsure.</p>
-        </div>
-        <figure class="out">
-          <div class="fields"><div class="field process w4"><img class="doc" src="../uploads/pasted-1787259566948-0.png" alt="Task completion rates by owner"></div></div>
-          <figcaption class="label">Task results · 8 tasks × 8 owners</figcaption>
-        </figure>
-      </section>
-
-      <section class="chapter" id="findings">
-        <div class="story">
-          <h2>Finding the real problem</h2>
-          <p>Sitting beside owners explained the numbers. They struggled to find the frame number (VIN) the app asked for, and some skipped the guide written to help them.</p>
-          <p>Across the app the pattern repeated. Owners recognized what a feature was, but couldn’t predict what it would do after a tap. That became the thread for every change that followed: make each outcome predictable.</p>
-        </div>
-        <figure class="out">
-          <div class="fields"><div class="field process w4">
-            <img class="phone" src="../uploads/pasted-1787240270259-0%20crop.png" alt="Old Add vehicle screen with the VIN guide collapsed">
-            <img class="phone" src="../uploads/vin-guide-crop.png" alt="Old Add vehicle screen with the VIN location guide expanded">
-          </div></div>
-          <figcaption class="label">Where owners got stuck · the frame number (VIN) step</figcaption>
-        </figure>
-        <div class="quote">
-          <blockquote>“I would choose to add a vehicle with registration license because it is always in the wallet.”</blockquote>
-          <p class="label">— An owner during testing</p>
-        </div>
-      </section>
-
-      <section class="chapter" id="direction">
-        <div class="story">
-          <h2>Agreeing on a direction</h2>
-          <p>I turned the findings into improvement directions and presented them to Honda Vietnam before any screen was final. Checking business and technical feasibility early meant fewer surprises later.</p>
-          <p>The biggest change was letting owners add their vehicle with the registration paper they already carry, instead of hunting for a number on the frame.</p>
-        </div>
-        <figure class="out">
-          <div class="fields"><div class="field process w4"><img class="doc" src="../uploads/pasted-1787259704722-0.png" alt="Hi-fi wireframe of the to-be add vehicle flow"></div></div>
-          <figcaption class="label">Hi-fi wireframe of the to-be add vehicle flow</figcaption>
-        </figure>
-      </section>
-
-      <section class="chapter" id="designing">
-        <div class="story">
-          <h2>Designing the flow</h2>
-          <p>In the hi-fi wireframes, “By Registration Paper” sat alongside invoice and barcode. A progress bar split the flow into steps, and guidance appeared only for the method an owner picked. A tappable explainer covered technical terms, and a dealer contact option meant nobody was left stuck.</p>
-          <p>The same idea shaped the rest of the app. On My Vehicle, service booking moved up and maintenance history became tappable. Saving a dealer or following a vehicle now showed a clear confirmation, and where to find it later.</p>
-        </div>
-        <div class="out fields">
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/1-1978986c.png" alt="Add vehicle: choose a method"></div><figcaption class="label">Add vehicle · choose a method</figcaption></figure>
-          <figure class="w2-fig"><div class="field w2"><img class="phone" src="../uploads/3-af787c85.png" alt="By Registration Paper guidance"><img class="phone" src="../uploads/6-7d74bba8.png" alt="Camera capture of the registration paper"></div><figcaption class="label">By registration paper · steps + guidance</figcaption></figure>
-          <figure class="w1-fig"><div class="field w1"><img class="phone" src="../uploads/vehicle-detail-after-crop.png" alt="Redesigned My Vehicle with service booking first"></div><figcaption class="label">My Vehicle · service booking first</figcaption></figure>
-        </div>
-      </section>
-
-      <section class="chapter" id="testing-again">
-        <div class="story">
-          <h2>Testing again</h2>
-          <p>We put the new design in front of 6 owners. All 6 added their vehicle on their own device, and all 6 understood the new structure of the My Vehicle page.</p>
-          <p>Testing still caught details, such as in dealer search. I updated the design, then annotated every screen of the add vehicle flow so the development team could build it without guessing.</p>
-        </div>
-        <figure class="out">
-          <div class="fields"><div class="field process w4"><img class="doc" src="../uploads/pasted-1787259818449-0.png" alt="Annotated add vehicle flow for handoff"></div></div>
-          <figcaption class="label">Annotated add vehicle flow for the development team</figcaption>
-        </figure>
-      </section>
-
-      <section class="chapter" id="looking-back">
-        <div class="story">
-          <h2>Looking back</h2>
-          <p>This was the first project where I worked with so many stakeholders, especially the backend team. Testing every direction with real owners kept the team honest.</p>
-          <p>If I did it again, I would bring the frontend developer into the research sessions earlier. We confirmed technical feasibility only after the directions were drawn, and reworked details we could have settled in the first week.</p>
-        </div>
-      </section>
-    </div>
+  <div class="stage" style="--w:1512;--h:985">
+<div class="l" style="--x:494.24;--y:837.29;--iw:312.78;--ih:105;--r:-13.17deg"><img src="../img/v4/862ebaa67ad47117.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:702.23;--y:805.36;--iw:211.06;--ih:97.2;--r:-39.72deg"><img src="../img/v4/676f2b2e21ebd326.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:71.09;--y:885.11;--iw:228;--ih:105;--r:-9.49deg"><img src="../img/v4/7ba02a9cde53705a.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1375.95;--y:224.41;--iw:300.48;--ih:97.91;--r:43.87deg;--o:0.94"><img src="../img/v4/e4e5db3e00e9dd75.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1145;--y:669.4;--iw:393.71;--ih:120.62;--r:-24.79deg;--o:0.94"><img src="../img/v4/f925b1c61ecdfbbb.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1416.37;--y:604.53;--iw:521.37;--ih:168.43;--r:-32.28deg;--o:0.94"><img src="../img/v4/910106288b4fe959.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1064.11;--y:818.74;--iw:398.7;--ih:123.9;--r:-24.7deg;--o:0.74"><img src="../img/v4/0f846c3e4d0bd73e.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:346.37;--y:906.47;--iw:325.89;--ih:113.5;--r:-16.6deg;--o:0.94"><img src="../img/v4/b90a3d38e74712ad.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1377.66;--y:740.71;--iw:388.68;--ih:83.92;--r:-23.92deg;--o:0.94"><img src="../img/v4/8a1186dbd2f8ec77.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:801.09;--y:869.68;--iw:228;--ih:105;--r:-9.49deg"><img src="../img/v4/4c92da0adc29c1e9.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1321.9;--y:336.5;--iw:376.71;--ih:133.97;--r:70.91deg;--o:0.94"><img src="../img/v4/acbbf6564e083eaa.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l pad" style="--x:843.47;--y:778.67;--iw:2088.27;--ih:991.44;--r:25.66deg;--il:-0.21%;--it:-8.92%;--icw:101.87%;--ich:112.49%"><img src="../img/v4/35b6c5ef5e9f6bcc.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l pad" style="--x:785.82;--y:800;--iw:2088.27;--ih:991.44;--r:25.66deg;--il:-0.21%;--it:-8.92%;--icw:101.87%;--ich:112.49%"><img src="../img/v4/35b6c5ef5e9f6bcc.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1396.67;--y:627.62;--iw:285.16;--ih:105;--r:-16.82deg;--o:0.94"><img src="../img/v4/4001d6a7a1878f65.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1225.42;--y:715.59;--iw:248.6;--ih:105.97;--r:-6.39deg"><img src="../img/v4/85da215944b7fcbf.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:878.93;--y:786.75;--iw:302.27;--ih:97.2;--r:-23.68deg;--o:0.94"><img src="../img/v4/bcef4fcb9509bbe6.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:645.46;--y:910.24;--iw:388.68;--ih:176.59;--r:-16.6deg;--o:0.94"><img src="../img/v4/acf12ee4cf9aa7bb.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" aria-hidden="true" style="--x:1330;--y:215;--iw:250;--ih:110;--r:-32deg;--o:.85;background:var(--magenta-field);border-radius:50%"></div>
+<div class="l" aria-hidden="true" style="--x:770;--y:770;--iw:270;--ih:112;--r:-18deg;--o:.85;background:var(--blue-field);border-radius:50%"></div>
+<div class="l box" style="--x:935;--y:510;--iw:285;--ih:593.8;--r:-7deg;z-index:2"><div class="dev" style="--w:calc(285/1512*100cqw)"><div class="scr"><img src="../uploads/HO-001-01%20-%202.png" alt="My Honda+ home screen with the vehicle card" loading="lazy" style="object-position:top"></div></div></div><div class="l box" style="--x:1195;--y:465;--iw:250;--ih:520.8;--r:8deg;z-index:1"><div class="dev" style="--w:calc(250/1512*100cqw)"><div class="scr"><img src="../uploads/1-1978986c.png" alt="Add vehicle: choose how to register the VIN" loading="lazy" style="object-position:top"></div></div></div>
   </div>
+  <div class="title">
+    <p class="label">Client project - Honda Vietnam</p>
+    <h1>Redesigned My Honda+ around where real owners got stuck</h1>
+  </div>
+</div>
+<main>
+  <div class="page-art" aria-hidden="true">
+<div class="l pad" style="--x:907.72px;--y:1745.72px;--iw:2437.35px;--ih:760.81px;--r:45deg;--il:-0.12%;--it:-12.09%;--icw:101.09%;--ich:116.76%"><img src="../img/v4/5deaedb009d09ae7.svg" alt="" loading="lazy"></div>
+  </div>
+  <section class="overview wide rise" aria-label="Project facts">
+    <div class="fact"><p class="label">Client</p><p>Honda Vietnam</p></div>
+    <div class="fact"><p class="label">Timeline</p><p>9/2023 – 12/2023</p></div>
+    <div class="fact"><p class="label">My role</p><p>UX design, PM</p></div>
+    <div class="fact"><p class="label">Design team</p><p>1 Sr. UX designer<br>1 UX designer<br>1 UI designer</p></div>
+    <div class="fact"><p class="label">Shipped</p><p>4/2024</p></div>
+    <div class="fact"><p class="label">Platform</p><p>Mobile app</p></div>
+  </section>
 
-  <!-- 5 · More works, 12 col -->
-  <section class="more wrap">
-    <h2 class="works-title">more works</h2>
-    <div class="works">
-      <a class="card" href="aeon-case-study.html">
-        <div class="media"><div class="laptop"><div class="scr"><div class="as as1"><img class="tall" src="../uploads/pasted-1787104879056-0.webp" alt="Aeon Beta homepage"></div><div class="as as2"><img src="../uploads/pasted-1787104903604-0.webp" alt="Movie detail"></div><div class="as as3"><img src="../uploads/pasted-1787235361390-0.webp" alt="Showtimes by day and time"></div><div class="as as4"><img src="../uploads/pasted-1787104921800-0.png" alt="Seat selection"></div><div class="as as5"><img src="../uploads/pasted-1787104954212-0.png" alt="Seat fare"></div><div class="as as6"><img src="../uploads/pasted-1787235406305-0.webp" alt="Add-ons"></div><div class="as as7"><img src="../uploads/pasted-1787235426330-0.webp" alt="Purchase completed"></div></div><div class="base"></div></div></div>
-        <div class="meta"><div><div class="type">Client project</div><h3>Aeon Beta: cinema website UX design</h3></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></div>
-      </a>
-      <div class="card">
-        <div class="media empty">Cover coming soon</div>
-        <div class="meta"><div><div class="type">Course-based project</div><h3>Upwell: Screen time to People time app</h3><span class="soon">Coming soon</span></div></div>
-      </div>
+  <p class="lead rise">My Honda+ had a broad set of features for vehicle owners, but usability issues across key flows made some features difficult to understand and use. I led UX research and redesign across vehicle registration, the My Vehicle page, and engagement features, working with Honda Vietnam to validate the direction and feasibility.</p>
+
+  <section class="process wide rise">
+    <h2 class="h-section">The process</h2>
+    <div class="phases"><div class="phase"><p class="label">01</p><h3>Research</h3><p>Heuristic analysis was conducted collaboratively with a UX designer, visual designer, and frontend developer. I synthesized the findings and used them to design the usability-testing tasks. From the findings, we designed 8 tasks and tested them with 8 users, measuring completion rate.</p><ul class="chips"><li>Heuristic Analysis</li><li>Usability Testing</li></ul></div><div class="phase"><p class="label">02</p><h3>UX Improvements</h3><p>Based on insights from the research, I developed improvement directions and presented them to the client to confirm business and technical feasibility before completing the hi-fi wireframe.</p><ul class="chips"><li>Improvement Direction</li><li>Wireframe</li></ul></div><div class="phase"><p class="label">03</p><h3>User Testing and Iteration</h3><p>Verified the design with 6 users and updated the design as needed.</p><ul class="chips"><li>Acceptance Testing</li><li>Design Iteration</li><li>Documenting for Delivery</li></ul></div></div>
+  </section>
+
+  <section class="problems wide rise">
+    <span class="big-oval" aria-hidden="true"></span>
+    <div class="prose"><h2 class="h-section">The Problems</h2><p class="body-l">The app had useful features, but users couldn’t always understand how they worked, what would happen after an interaction, or why they should return to them.</p></div>
+    <ol class="pcards">
+      <li><span>01</span>Users struggled to add their vehicle</li>
+      <li><span>02</span>The My Vehicle page didn’t surface information in a way users expected</li>
+      <li><span>03</span>Favorite / Follow / Like didn’t communicate their purpose or outcome.</li>
+    </ol>
+  </section>
+
+  <section class="chapter wide" id="add-vehicle">
+    <div class="prose ch-text"><p class="label">01. At the crucial entrance feature, which is the Add a Vehicle page</p><h2 class="h-section">Users couldn’t find their likely most used method and bypassed the app’s guidance entirely</h2><p class="body-l">Out of 8 users, 4 were unable to add vehicles successfully due to the number digit of VIN. Users experienced difficulty identifying the frame number, and some completed the task without referring to the provided instructions. <b>The current instructions may not effectively help users locate or identify the required vehicle information.</b></p></div>
+    <div class="belief rise">
+      <div class="b"><p class="label">We believe that we should</p><p class="statement">Prioritize the method of adding a vehicle that users find most convenient in practice.</p><p class="body-l">Research showed that users preferred using information from their registration paper, so I added <b>“By Registration Paper”</b> as an alternative way to find the VIN.</p></div>
+      <blockquote class="q"><p class="qh">And users loved it.</p><p class="qt">“I would choose to add a vehicle with registration license because it is always in the wallet. I think that adding by invoice and barcode is suitable for users who have just bought the vehicle”</p><cite>Mr. T (30)</cite></blockquote>
+    </div>
+    <div class="reel rise"><figure class="fig" style="--fw:380px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img style="--i:0" src="../uploads/1-1978986c.png" alt="1. by invoice" loading="lazy"><img style="--i:1" src="../uploads/2-ac1de378.png" alt="2. by barcode" loading="lazy"><img style="--i:2" src="../uploads/3-af787c85.png" alt="3. by registration paper" loading="lazy"><img style="--i:3" src="../uploads/4-bb67c21c.png" alt="4. directly on the vehicle" loading="lazy"><img style="--i:4" src="../uploads/5-29d71e9f.png" alt="5. tap to scan or enter VIN" loading="lazy"><img style="--i:5" src="../uploads/6-7d74bba8.png" alt="6. camera capture" loading="lazy"><img style="--i:6" src="../uploads/7-377ffc6a.png" alt="7. input vehicle info" loading="lazy"><img style="--i:7" src="../uploads/8-c1d92011.png" alt="8. addition completed" loading="lazy"></div></div></div></figure><ol class="reel-steps"><li class="grp"><div class="grp-h"><span class="np">1</span>Pick one way to find the VIN</div><ul class="reel-opts"><li style="--i:0">By invoice</li><li style="--i:1">By barcode</li><li style="--i:2">By registration paper</li><li style="--i:3">Directly on the vehicle</li></ul></li><li style="--i:4"><span class="np">2</span>Scan the VIN with the camera, or type it in</li><li style="--i:6"><span class="np">3</span>Input vehicle info</li><li style="--i:7"><span class="np">4</span>Addition completed</li></ol></div>
+    <div class="flow8-old" hidden><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/1-1978986c.png" alt="1. by invoice" loading="lazy" style="object-position:top"></div></div></div><figcaption>1. by invoice</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--lime-field)"><div class="dev"><div class="scr"><img src="../uploads/2-ac1de378.png" alt="2. by barcode" loading="lazy" style="object-position:top"></div></div></div><figcaption>2. by barcode</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/3-af787c85.png" alt="3. by registration paper" loading="lazy" style="object-position:top"></div></div></div><figcaption>3. by registration paper</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--lime-field)"><div class="dev"><div class="scr"><img src="../uploads/4-bb67c21c.png" alt="4. directly on the vehicle" loading="lazy" style="object-position:top"></div></div></div><figcaption>4. directly on the vehicle</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/5-29d71e9f.png" alt="5. tap to scan or enter VIN" loading="lazy" style="object-position:top"></div></div></div><figcaption>5. tap to scan or enter VIN</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--lime-field)"><div class="dev"><div class="scr"><img src="../uploads/6-7d74bba8.png" alt="6. camera capture" loading="lazy" style="object-position:top"></div></div></div><figcaption>6. camera capture</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/7-377ffc6a.png" alt="7. input vehicle info" loading="lazy" style="object-position:top"></div></div></div><figcaption>7. input vehicle info</figcaption></figure><figure class="fig" style="--fw:319.5px"><div class="field" style="--bg:var(--lime-field)"><div class="dev"><div class="scr"><img src="../uploads/8-c1d92011.png" alt="8. addition completed" loading="lazy" style="object-position:top"></div></div></div><figcaption>8. addition completed</figcaption></figure></div>
+    <div class="imp rise">
+      <div class="pl"><p class="label">We also improved UX by</p><p class="body-l">Adding a progress bar, progressive info revealing guide users step by step without overwhelming them, providing a jargon explainer make it easier for even new bike holders.</p>
+      <ol class="points"><li><span class="np">1</span><div><h4>Progress bar</h4><p>Splitting the flow into distinct steps makes the process easier to follow and reduces cognitive load.</p></div></li><li><span class="np">2</span><div><h4>Progressive disclosure</h4><p>Guidance for the selected method is revealed step-by-step, so users are guided without being overwhelmed upfront.</p></div></li><li><span class="np">3</span><div><h4>Jargon explainer</h4><p>A tappable prompt clarifies technical terms, making the flow more approachable for first-time bike owners.</p></div></li><li><span class="np">4</span><div><h4>Built-in support</h4><p>A “Contact nearest Honda dealer for support” option gives users a way forward if they get stuck, instead of leaving them to fail silently.</p></div></li></ol></div>
+      <div class="figrow"><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/1-1978986c.png" alt="top: steps, methods, explainer" loading="lazy" style="object-position:top"></div></div><span class="fpin r" style="--py:88">1</span><span class="fpin l" style="--py:150">2</span><span class="fpin r" style="--py:258">3</span></div><figcaption>top: steps, methods, explainer</figcaption></figure><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev"><div class="scr"><img src="../uploads/1-1978986c.png" class="end" alt="bottom: dealer support" loading="lazy"></div></div><span class="fpin r" style="--py:400">4</span></div><figcaption>bottom: dealer support</figcaption></figure></div>
     </div>
   </section>
-</main>
 
-<footer class="foot">
-  <div class="wrap">
-    <h2>Pull up<br>a stool.</h2>
-    <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
-    <div class="tiles">
-      <a class="tile light" href="mailto:rachelh0723@gmail.com">Email me <span class="ar" aria-hidden="true">→</span></a>
-      <a class="tile light ext" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">LinkedIn <span class="ar" aria-hidden="true">↗</span></a>
+  <section class="chapter wide" id="my-vehicle">
+    <div class="ch-split"><div class="prose ch-text"><p class="label">02. At the My Vehicle page, where users could have made the most of the information the app offers but</p><h2 class="h-section">The page didn’t give users a reason to come back</h2><p class="body-l">6/8 users initially understood the purpose of some features by simply viewing the section names. However, when they had to use it, most users had many questions and were confused by the design. <b>This means that users could recognize what the sections represented, but struggled to understand what would happen when they interacted with them.</b></p></div>
+      <figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--lav)"><div class="dev"><div class="scr"><img src="../uploads/vehicle-detail-crop.png" alt="before: vehicle detail" loading="lazy" style="object-position:top"></div></div></div><figcaption>before: vehicle detail</figcaption></figure></div>
+    <div class="lead-block rise"><p class="label">So,</p><p class="statement">Enhance the design to make affordances clearer and outcomes more predictable</p></div>
+    <div class="imp rise">
+      <div class="pl"><p class="label">We also</p><p class="body-l">Enhance the card order, leverage the PI history data, ensure that clicking on it will reveal the service history details screen, and modify labels making it more sense from user perspective</p>
+      <ol class="points"><li><span class="np">1</span><div><h4>Card order</h4><p>Make high-value actions easier to find. Move service booking higher because it is one of the most important recurring actions.</p></div></li><li><span class="np">2</span><div><h4>Reduced cognitive load</h4><p>Turn passive information into actionable content. Make maintenance history tappable because users expected additional details.</p></div></li><li><span class="np">3</span><div><h4>Make the most useful of provided information</h4><p>Reduce visual clutter. Keep stable/low-priority information collapsed while keeping frequently changing information visible.</p></div></li><li><span class="np">4</span><div><h4>Modified labels</h4><p>Made it tappable, leading to a new dedicated PI History screen directly resolving the “users tried to click because they expected more detail” finding.</p></div></li></ol></div>
+      <div class="figrow"><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev flow-play" data-flow='[{"src":"../uploads/vehicle-detail-after-crop.png","bar":0,"hold":900},{"src":"../uploads/vehicle-detail-after-crop.png","bar":0,"y":330,"hold":2100},{"src":"../uploads/vehicle-detail-after-crop.png","bar":0,"y":1180,"hold":2100},{"src":"../uploads/vehicle-detail-after-crop.png","bar":0,"y":1925,"hold":2300}]' data-pins='[{"n":1,"y":637},{"n":2,"y":1441,"s":"l"},{"n":3,"y":2271}]'><div class="scr"><img src="../uploads/vehicle-detail-after-crop.png" alt="after: vehicle detail" loading="lazy" style="object-position:top"></div></div></div></figure><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--lime-field)"><div class="dev flow-play" data-flow='[{"src":"../uploads/vehicle-detail-after-crop.png","bar":0,"y":1180,"hold":1700,"tap":[87,1564]},{"src":"../uploads/pi-history-crop.png","bar":0,"hold":1900},{"src":"../uploads/pi-history-crop.png","bar":0,"y":820,"hold":2200}]' data-pins='[{"n":4,"y":73,"src":"../uploads/pi-history-crop.png"},{"n":4,"y":1441,"src":"../uploads/vehicle-detail-after-crop.png"}]'><div class="scr"><img src="../uploads/pi-history-crop.png" alt="after: tapping Periodical Inspection opens the PI history screen" loading="lazy" style="object-position:top"></div></div></div></figure></div>
     </div>
-    <div class="base"><span>© 2026 Hien Tran</span><a href="#top">Back to top ↑</a></div>
+    <div class="accept rise">
+      <div><p class="label">Acceptance testing — 6 users</p><h3>And users completed smoothly in the verification</h3><p class="body-l">6/6 participants understood the revised section structure during usability testing.</p></div>
+      <ul class="dash sm"><li>Reasonable display order</li><li>Users feel no problem when some seemingly unimportant sections are displayed in the lower area and remain closed by default.</li></ul>
+    </div>
+  </section>
+
+  <section class="chapter wide" id="favorite-follow-like">
+    <div class="prose ch-text"><p class="label">03. Users couldn’t tell what Favorite, Follow, and Like would do</p><h2 class="h-section">Familiar-looking interactions created unexpected outcomes, making users unsure what each feature was for</h2><p class="body-l">Only 1 of 8 users completed these tasks smoothly. <b>The interactions didn’t match users’ existing mental models.</b></p></div>
+    <div class="imp rise">
+      <div class="pl"><ol class="points"><li><span class="np">1</span><div><h4>Favorite</h4><p>Users don’t know saved dealers can be reviewed later from the top My vehicle page, or what value the list offers.</p></div></li><li><span class="np">2</span><div><h4>Follow</h4><p>Doesn’t read as clickable, and its outcome isn’t predictable.</p></div></li><li><span class="np">3</span><div><h4>Like</h4><p>Users mistake it for a bookmark, expecting the app to follow up with info on that color later.</p></div></li></ol></div>
+      <div class="figrow"><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--lav)"><div class="dev"><div class="scr"><img src="../uploads/pasted-1787256338223-0-crop.png" alt="before: dealer detail" loading="lazy" style="object-position:top"></div></div><span class="fpin r" style="--py:36">1</span></div><figcaption>before: dealer detail</figcaption></figure><figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--lav)"><div class="dev"><div class="scr"><img src="../uploads/pasted-1787256350909-0-crop.png" alt="before: vehicle price &amp; color" loading="lazy" style="object-position:top"></div></div><span class="fpin r" style="--py:56">2</span><span class="fpin l" style="--py:300">3</span></div><figcaption>before: vehicle price & color</figcaption></figure></div>
+    </div>
+    <div class="lead-block rise"><p class="label">Our solutions were</p><p class="statement">Use familiar interaction patterns and make the outcome of every action clear.</p></div>
+    <div class="imp changes rise"><div class="pl"><p class="label">What I changed</p><ol class="points"><li><span class="np">1</span><div><h4>Clear feedback</h4><p>Added confirmation after each action so users could understand what happened and where the result was saved.</p></div></li><li><span class="np">2</span><div><h4>Explain the value</h4><p>Added a short first-use explanation to clarify what saving a dealer does and surfaced the saved dealers where users would expect to find them.</p></div></li><li><span class="np">3</span><div><h4>Use familiar conventions</h4><p>Replaced ambiguous icons with more recognizable patterns, such as a bookmark for saving and a heart for liking.</p></div></li></ol></div><div class="figrow">
+      <figure class="fig" style="--fw:300px"><div class="field" style="--bg:var(--cyan-field)"><div class="dev flow-play" data-flow='[{"src":"../uploads/pasted-1787256338223-0-crop.png","hold":1300,"tap":[339,71]},{"src":"../uploads/pasted-1787256338223-0-crop.png","toast":"../uploads/pasted-1787257097853-0-crop.png","hold":1500,"tap":[317,741]},{"src":"../uploads/pasted-1787256171340-0-crop.png","hold":2000},{"src":"../uploads/follow-product.png","to":"fade","bar":0,"hold":1300,"tap":[157,248]},{"src":"../uploads/follow-product.png","bar":0,"toast":"../uploads/follow-toast.png","hold":1500,"tap":[317,741]},{"src":"../uploads/follow-list.png","bar":0,"hold":2000}]'><div class="scr"><img src="../uploads/pasted-1787256338223-0-crop.png" alt="Saving a dealer: a tap on the heart shows a confirmation, then opens My dealers. Following a vehicle works the same way." loading="lazy"></div></div></div><figcaption>save a dealer, then follow a vehicle</figcaption></figure></div></div>
+  </section>
+
+  <section class="s5 rise">
+    <h2 class="h-section">My reflection</h2>
+    <div class="body">
+      <p class="body-l">This project is a part of the bigger project - Digital Communication. This is the first project where I have worked with many stakeholders, especially the backend team.</p>
+      <p class="body-l"><b>What went well.</b> Testing every direction with real owners kept the team honest. When the research showed that riders reach for their registration licence rather than a frame number, we changed the default instead of defending the original flow, and the client agreed because the evidence was in front of them.</p>
+      <p class="body-l"><b>What I would do differently.</b> I would have brought the frontend developer into the research sessions earlier. We confirmed technical feasibility after the improvement directions were drawn, which meant reworking details we could have settled in the first week.</p>
+    </div>
+  </section>
+
+  <section class="more">
+    <p>More works</p>
+    <div class="cards">
+      <a class="card rise" href="aeon-case-study.html">
+        <div class="stage" style="--w:664;--h:490" aria-hidden="true"><div class="sub" style="--w:1328;left:calc(-143.14/664*100cqw);width:calc(796.8/664*100cqw)"><div class="l" style="--x:1078.41;--y:623.14;--iw:521.37;--ih:272.61;--r:24.78deg;--o:0.94"><img src="../img/v4/a1a6392fd35d01d3.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:535.82;--y:346.06;--iw:382.41;--ih:172.58;--r:18.82deg;--o:0.74"><img src="../img/v4/9c4e0c6501bd2a66.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l cl" style="--x:848.97;--y:406;--iw:646;--ih:812;background:#fff"><div class="l cover" style="--x:323;--y:383.5;--iw:1950;--ih:1097;--o:0.76"><img src="../img/v4/c8bc92e4ba63fc0c.png" alt="" loading="lazy" decoding="async"></div><div class="l" style="--x:329.38;--y:387.36;--iw:644;--ih:528;--r:-105deg"><img src="../img/v4/4735a9e6f7755689.svg" alt="" loading="lazy" decoding="async"></div><div class="l laptop" style="--x:323.03;--y:379;--iw:526;--ih:323.26"><span style="position:absolute;left:calc(28/var(--w)*100cqw);right:calc(28/var(--w)*100cqw);top:0;height:calc(312.7/var(--w)*100cqw);background:#1e1e1e;border-radius:calc(15.84/var(--w)*100cqw)"></span><span style="position:absolute;left:calc(36/var(--w)*100cqw);width:calc(454/var(--w)*100cqw);top:calc(9.5/var(--w)*100cqw);height:calc(285.17/var(--w)*100cqw);border-radius:calc(3.96/var(--w)*100cqw);overflow:hidden"><img src="../img/v4/fe531b20ca6bab0e.png" alt="Aeon Beta Cinema website home" style="position:absolute;left:0;top:0;width:100%;height:868.43%"><span style="position:absolute;inset:0;background:#0003"></span></span><span style="position:absolute;left:0;right:0;bottom:0;height:calc(11.61/var(--w)*100cqw);background:#2b2b2b;border-radius:0 0 calc(10.56/var(--w)*100cqw) calc(10.56/var(--w)*100cqw)"></span></div></div></div></div>
+        <div class="pj-text">
+      <p class="num">02</p>
+      <div class="head">
+        <p class="kind">Client project - Aeon Entertainment</p>
+        <div class="title-row"><h3>Aeon Beta <span class="last">Cinema<span class="arrow-btn" aria-hidden="true">→</span></span></h3></div>
+        <p class="desc">Designed the site that launched Aeon Beta’s first cinema in Vietnam</p>
+      </div>
+    </div>
+      </a>
+      <a class="card rise" href="upwell-case-study.html">
+        <div class="stage" style="--w:664;--h:490" aria-hidden="true">
+<div class="l" style="--x:532.63;--y:205.23;--iw:145.4;--ih:243.5;--r:32.34deg;--k:-2.71deg"><img src="../img/v4/8ebfa261ce714c5d.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:131.37;--y:349.42;--iw:145.4;--ih:243.5;--r:32.34deg;--k:-2.71deg"><img src="../img/v4/115fcf0ea039cf7a.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:314.37;--y:282.09;--iw:284.8;--ih:345.8;--r:10.33deg;--k:-1.09deg"><img src="../img/v4/4d52481afb14f3e8.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l cl" style="--x:334.76;--y:244.09;--iw:389.7;--ih:488.17;--il:-70.65%;--it:0%;--icw:187.85%;--ich:100%"><img src="../img/v4/b57569bed958557b.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:333.66;--y:243.7;--iw:318.54;--ih:388.49"><img src="../img/v4/ba0986a30c627827.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l cl" style="--x:329.12;--y:256.14;--iw:130.74;--ih:269.13;border-radius:calc(37/664*100cqw);--il:-82.39%;--it:-16.61%;--icw:388.69%;--ich:122.74%"><img src="../img/v4/76cc95a5c8c666ae.png" alt="" loading="lazy" decoding="async"></div>
+        </div>
+        <div class="pj-text">
+      <p class="num">03</p>
+      <div class="head">
+        <p class="kind">Course based project</p>
+        <div class="title-row"><h3><span class="last">Upwell<span class="arrow-btn" aria-hidden="true">→</span></span></h3></div>
+        <p class="desc">Upwell turns the evening scroll into time with real people</p>
+      </div>
+    </div>
+      </a>
+    </div>
+  </section>
+
+<footer class="footer">
+  <div class="stage" style="--w:1512;--h:564" aria-hidden="true">
+<div class="l pad" style="--x:953.34;--y:518.42;--iw:1370.23;--ih:445.75;--il:-0.36%;--it:-1.12%;--icw:100.72%;--ich:102.24%"><img src="../img/v4/0a41bb7d006136c7.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:395.69;--y:692.32;--iw:312.78;--ih:105;--r:-13.17deg"><img src="../img/v4/862ebaa67ad47117.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1225.52;--y:597.28;--iw:295.47;--ih:105;--r:-16.24deg"><img src="../img/v4/e218fc9ee53ca497.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:237.21;--y:585.87;--iw:322.18;--ih:139.57;--r:-12.22deg;--o:0.94"><img src="../img/v4/5b05dfb7aada6c12.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:424.23;--y:771.39;--iw:211.06;--ih:97.2;--r:-39.72deg"><img src="../img/v4/676f2b2e21ebd326.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:175.93;--y:821.78;--iw:302.27;--ih:97.2;--r:-23.68deg;--o:0.94"><img src="../img/v4/bcef4fcb9509bbe6.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:791.09;--y:626.14;--iw:228;--ih:105;--r:-9.49deg"><img src="../img/v4/7ba02a9cde53705a.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:845.81;--y:355.71;--iw:300.48;--ih:97.91;--r:-25.14deg;--o:0.94"><img src="../img/v4/f41c8d6c39812e6f.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l pad" style="--x:671.5;--y:470;--iw:1849;--ih:940;--il:-0.26%;--it:-9.42%;--icw:102.27%;--ich:113.22%"><img src="../img/v4/1e4fc7a3682162fa.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1100;--y:350.86;--iw:393.71;--ih:120.62;--r:-24.79deg;--o:0.94"><img src="../img/v4/f925b1c61ecdfbbb.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1371.37;--y:285.99;--iw:521.37;--ih:168.43;--r:-32.28deg;--o:0.94"><img src="../img/v4/910106288b4fe959.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1016.84;--y:510.76;--iw:411.1;--ih:194.96;--r:-32.28deg;--o:0.94"><img src="../img/v4/795a9a6dee0c6e92.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1003;--y:654.15;--iw:398.7;--ih:123.9;--r:-24.7deg;--o:0.74"><img src="../img/v4/71e7fa1be480b021.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1351.67;--y:309.08;--iw:285.16;--ih:105;--r:-16.82deg;--o:0.94"><img src="../img/v4/4001d6a7a1878f65.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:600.46;--y:591.7;--iw:388.68;--ih:176.59;--r:-16.6deg;--o:0.94"><img src="../img/v4/acf12ee4cf9aa7bb.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:732.37;--y:700.5;--iw:325.89;--ih:113.5;--r:-16.6deg;--o:0.94"><img src="../img/v4/b90a3d38e74712ad.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1390.66;--y:412.74;--iw:388.68;--ih:83.92;--r:-23.92deg;--o:0.94"><img src="../img/v4/8a1186dbd2f8ec77.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:756.09;--y:551.14;--iw:228;--ih:105;--r:-9.49deg"><img src="../img/v4/4c92da0adc29c1e9.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1003.09;--y:497.14;--iw:228;--ih:105;--r:-9.49deg"><img src="../img/v4/4c92da0adc29c1e9.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1180.42;--y:397.05;--iw:248.6;--ih:105.97;--r:-6.39deg"><img src="../img/v4/85da215944b7fcbf.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:682.84;--y:524.2;--iw:1706.89;--ih:1055.27;--r:14.01deg"><img src="../img/v4/b707082224a319f9.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:1417.06;--y:466.47;--iw:267.17;--ih:105;--r:-16.82deg"><img src="../img/v4/adb771398e8ca93f.svg" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:135.63;--y:809.53;--iw:376.71;--ih:133.97;--r:-26.08deg;--o:0.94"><img src="../img/v4/63946e3c82c4b4f5.png" alt="" loading="lazy" decoding="async"></div>
+<div class="l" style="--x:395.46;--y:594.12;--iw:382.41;--ih:172.58;--r:-38.24deg;--o:0.74"><img src="../img/v4/c2af0dd7bdd8209a.png" alt="" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="signoff">
+    <h2>Pull up a stool.</h2>
+    <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
+    <div class="actions">
+      <a class="btn fill" href="mailto:rachelh0723@gmail.com">Email me <span class="ar" aria-hidden="true">→</span></a>
+      <a class="btn" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">LinkedIn <span class="ar" aria-hidden="true">↗</span></a>
+    </div>
   </div>
 </footer>
-
-<script src="../js/v3.js"></script>
+</main>
+<script src="../js/v4.js" defer></script>
 </body>
 </html>
