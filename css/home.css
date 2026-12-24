@@ -123,7 +123,7 @@ a{color:inherit;text-decoration:none}
 .signoff p{width:561rem;margin-top:24rem;font:400 20rem/1.6 "Be Vietnam Pro";color:var(--navy)}
 .actions{display:flex;align-items:center;gap:36rem;margin-top:24rem}
 .btn-c{display:inline-flex;align-items:center;gap:10rem;background:#f5f6f8;border-radius:28rem;padding:16rem 28rem;font:500 16rem/1.5 "Be Vietnam Pro";color:var(--navy)}
-.btn-t{font:500 16rem/1.5 "Be Vietnam Pro";color:var(--navy);display:inline-flex;gap:10rem}
-.arrow{font:500 20rem/24rem "Host Grotesk"}
+.btn-t{font:500 16rem/1.5 "Be Vietnam Pro";color:var(--navy);display:inline-flex;align-items:center;gap:10rem}
+.arrow{width:16rem;height:16rem;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
