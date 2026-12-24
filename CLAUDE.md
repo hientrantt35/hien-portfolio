@@ -18,3 +18,8 @@ Static site (plain HTML + CSS, no build step), deployed on Vercel. Preview local
 
 ## Artifact preview
 The V3 pages are also published as a claude.ai artifact for design review: slug `ba5d0773-3a06-4e26-a37e-b781fd108669` (https://claude.ai/artifact/Q1kZ2CCqX9Ps4hiJuyuSXz). Republish the changed files to the same slug (publish_files, mode patch) instead of making a new artifact.
+
+## Final homepage (Dec 24, 2026 — branch `home-final-dec24`)
+- `index.html` is the final Home (approved by Hien): ribbon hero with headline + subline, an autoplaying "Selected work" section (each project ~5.4 s: facts highlight in turn, then a left→right wipe to the next; titles and fact labels reveal on entry), and the "Pull up a stool." footer.
+- Its styles are in `css/home.css` and its script in `js/home.js` (project data at the top of the file); art in `img/home/`, extra fonts Host Grotesk static 400/500/700/700i and Urbanist 500 in `fonts/`. It does not use `css/v3.css`; the other pages still do.
+- Design source: claude.ai artifact https://claude.ai/artifact/V4gKVjMao2CiZZws8SbxP2 (slug e343584c-442b-4271-92a7-447205d64a79) and the Claude project doc FEATURED-TURNTABLE-WF-DEC16.md. Layout is a 1512-wide canvas scaled with the viewport (desktop only for now).

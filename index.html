@@ -3,80 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hien Tran — Portfolio V3</title>
-<meta name="description" content="Hien Tran is a UX designer who listens for what people don't say, then designs for the real problem behind the request.">
+<title>Hien Tran — Product Designer</title>
+<meta name="description" content="Hi, I'm Hien, a research-driven Product Designer. I bring people, product thinking, and design together to turn complex problems into products that work for real users.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hien-portfolio-dusky.vercel.app/">
-<meta property="og:title" content="Hien Tran — UX Designer">
-<meta property="og:description" content="Why do some products feel like they were actually listening?">
+<meta property="og:title" content="Hien Tran — Product Designer">
+<meta property="og:description" content="I bring people, product thinking, and design together to turn complex problems into products that work for real users.">
 <meta property="og:image" content="https://hien-portfolio-dusky.vercel.app/uploads/og/home.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/v3.css">
+<link rel="preload" href="fonts/host-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}</style>
+<link rel="stylesheet" href="css/home.css">
 </head>
-<body id="top">
+<body>
+<div class="page">
+  <header class="hero">
+    <img class="logo" src="img/home/logo.png" alt="">
+    <a class="brand" href="index.html">Hien Tran</a>
+    <nav class="links" aria-label="Main">
+      <a href="#work">Work</a><a href="about.html">About</a><a href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Resume</a>
+      <a class="pill" href="#contact">Contact</a>
+    </nav>
+    <h1 class="heroline"><em>Hi, I’m Hien,</em><br>a research-driven<br>Product Designer.</h1>
+    <p class="herosub">I bring people, product thinking, and design together to turn complex problems into products that work for real users.</p>
+    <a class="cue" href="#work">Selected work <span>↓</span></a>
+  </header>
 
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="index.html"><b>HT</b><span>UX Designer</span></a>
-  </div>
-</header>
-
-<main>
-  <!-- Hero: hook question, then the statement. The name is saved for the About page. -->
-  <section class="hero">
-    <div class="wrap grid12">
-      <div class="in">
-        <h1 class="hook">Why do some products feel like they were actually listening?</h1>
-        <p class="statement">Because the best insights aren’t always spoken. <span class="pa">I pay attention</span> to the little things, question assumptions, and design for what truly matters.</p>
-        <div class="tiles">
-          <a class="tile down" href="#work">my works <span class="ar" aria-hidden="true">↓</span></a>
-          <a class="tile" href="about.html">about me <span class="ar" aria-hidden="true">→</span></a>
-        </div>
-      </div>
+  <section class="cs" id="work" aria-label="Selected work">
+    <div class="sec" id="sec">
+      <p class="cap idx-label">Selected work</p>
+      <ol class="idx" id="idx"></ol>
+      <div class="ovals" id="ovals" aria-hidden="true"></div>
+      <div class="stage" id="stage" aria-hidden="true"></div>
+      <div class="queue" id="queue" aria-hidden="true"></div>
+      <div id="panels"></div>
+      <div class="ctrl"><div class="bars" id="bars" aria-hidden="true"></div></div>
     </div>
   </section>
 
-  <!-- My works: two columns, the left one starts lower -->
-  <section id="work" class="wrap">
-    <h2 class="sr-only">My works</h2>
-    <div class="works">
-      <div class="col">
-        <a class="card" href="work/honda-case-study.html">
-          <div class="media"><div class="phone-mock" aria-label="My Honda+ app screens"><img class="hs hs1" src="uploads/1.png" alt="My Honda+ home"><img class="hs hs2" src="uploads/2.png" alt="My Honda+ product detail"><img class="hs hs3" src="uploads/3.png" alt="My Honda+ add vehicle"></div></div>
-          <div class="meta"><div><div class="type">Client project</div><h3>My Honda+: app UX improvement</h3></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></div>
-        </a>
-        <div class="card">
-          <div class="media"><div class="laptop"><div class="scr dark"><img class="ms" src="uploads/pasted-1787235771906-0.webp" alt="The Skyscraper Museum homepage"></div><div class="base"></div></div></div>
-          <div class="meta"><div><div class="type">Personal project</div><h3>Information Architecture Revamp for Skyscraper Museum</h3><span class="soon">Coming soon</span></div></div>
-        </div>
-      </div>
-      <div class="col">
-        <a class="card" href="work/aeon-case-study.html">
-          <div class="media"><div class="laptop"><div class="scr"><div class="as as1"><img class="tall" src="uploads/pasted-1787104879056-0.webp" alt="Aeon Beta homepage"></div><div class="as as2"><img src="uploads/pasted-1787104903604-0.webp" alt="Movie detail"></div><div class="as as3"><img src="uploads/pasted-1787235361390-0.webp" alt="Showtimes by day and time"></div><div class="as as4"><img src="uploads/pasted-1787104921800-0.png" alt="Seat selection"></div><div class="as as5"><img src="uploads/pasted-1787104954212-0.png" alt="Seat fare"></div><div class="as as6"><img src="uploads/pasted-1787235406305-0.webp" alt="Add-ons"></div><div class="as as7"><img src="uploads/pasted-1787235426330-0.webp" alt="Purchase completed"></div></div><div class="base"></div></div></div>
-          <div class="meta"><div><div class="type">Client project</div><h3>Aeon Beta: cinema website UX design</h3></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span></div>
-        </a>
-        <div class="card">
-          <div class="media empty">Cover coming soon</div>
-          <div class="meta"><div><div class="type">Course-based project</div><h3>Upwell: Screen time to People time app</h3><span class="soon">Coming soon</span></div></div>
-        </div>
+  <footer class="foot" id="contact">
+    <div class="signoff">
+      <h2>Pull up a stool.</h2>
+      <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
+      <div class="actions">
+        <a class="btn-c" href="mailto:rachelh0723@gmail.com">Email me <span class="arrow">→</span></a>
+        <a class="btn-t" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">LinkedIn <span class="arrow">↗</span></a>
       </div>
     </div>
-  </section>
-</main>
+  </footer>
+</div>
 
-<footer class="foot">
-  <div class="wrap">
-    <h2>Pull up<br>a stool.</h2>
-    <p>Back home in Saigon, the best conversations happen over a cà phê sữa đá on the sidewalk. I’d love to have one with you, even if it’s over Zoom.</p>
-    <div class="tiles">
-      <a class="tile light" href="mailto:rachelh0723@gmail.com">Email me <span class="ar" aria-hidden="true">→</span></a>
-      <a class="tile light ext" href="https://www.linkedin.com/in/hientrantt/" target="_blank" rel="noopener">LinkedIn <span class="ar" aria-hidden="true">↗</span></a>
-    </div>
-    <div class="base"><span>© 2026 Hien Tran</span><a href="#top">Back to top ↑</a></div>
-  </div>
-</footer>
 
-<script src="js/v3.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>
