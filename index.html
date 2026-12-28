@@ -45,18 +45,6 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- hero ---------- */
 .hero{position:relative;height:982rem;background:var(--bg) url(img/hero_art.jpg) 0 0/100% 100% no-repeat;overflow:hidden}
-.logo{position:absolute;left:34rem;top:19rem;width:54rem;height:58rem}
-.logo img{position:absolute;transform:rotate(-15deg)}
-.logo .m1{left:5.48rem;top:4.74rem;width:42.93rem;height:48rem}
-.logo .m2{left:3.8rem;top:6.15rem;width:33.87rem;height:33.87rem}
-.logo .m3{left:19.88rem;top:22.99rem;width:19.74rem;height:14.93rem}
-.brand{position:absolute;left:105rem;top:36rem;font:500 24rem/1 Urbanist;letter-spacing:-.01em;color:var(--color-text-primary)}
-.links{position:absolute;left:1087rem;top:24rem;display:flex;align-items:center;gap:40rem}
-.links a{font:500 14rem/1.43 "Be Vietnam Pro";letter-spacing:.04em;text-transform:uppercase}
-.links a:hover{color:var(--color-text-body)}
-.pill{display:inline-flex;align-items:center;gap:8rem;background:var(--color-bg-inverse);color:var(--color-text-inverse);border-radius:var(--radius-full);padding:12rem 20rem;font:500 14rem/1.43 "Be Vietnam Pro";letter-spacing:.04em;text-transform:uppercase;transition:background .3s var(--ease-standard),color .3s var(--ease-standard)}
-.pill:hover{background:var(--color-field-lime);color:var(--color-text-primary)}
-.links .pill{margin-left:0}
 .heroline{position:absolute;left:139rem;top:214rem;width:814rem;font:700 64rem/1 "Host Grotesk";letter-spacing:-.02em;color:var(--color-text-primary)}
 .heroline em{font-style:italic}
 .herosub{position:absolute;left:139rem;top:438rem;width:520rem;font:400 20rem/1.6 "Be Vietnam Pro";color:var(--color-text-body)}
@@ -72,9 +60,6 @@ body{overflow-x:clip}
   header.hero,footer.foot{background:none;overflow:visible}
   header.hero::before,footer.foot::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(-1 * var(--bleed));right:calc(-1 * var(--bleed));background:var(--bg) url(img/hero_art.jpg) 50% 0/cover no-repeat}
   footer.foot::before{background-image:url(img/footer_art.jpg);background-position:50% 0}
-  .logo{left:calc(34rem - var(--bleed))}
-  .brand{left:calc(105rem - var(--bleed))}
-  .links{left:auto;right:calc(37rem - var(--bleed))}
 }
 
 /* ---------- selected work: project cards (final presentation design) ---------- */
@@ -125,18 +110,24 @@ a.pj:focus-visible{outline:2px solid var(--color-text-primary);outline-offset:4p
 /* phones: css/mobile.css */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 </style>
-<link rel="stylesheet" href="css/home-mobile.css?v=1230">
+<link rel="stylesheet" href="css/home-mobile.css?v=1231">
+<link rel="stylesheet" href="css/nav.css?v=1231">
 </head>
 <body>
 <div class="page">
   <header class="hero">
-    <span class="logo" aria-hidden="true"><img class="m1" src="img/v4/7aba74a76d042236.svg?v=1229" alt=""><img class="m2" src="img/v4/83e0dac33cfafb69.svg?v=1229" alt=""><img class="m3" src="img/v4/1ba49f313774a4bc.svg?v=1229" alt=""></span>
-    <a class="brand" href="index.html">Hien Tran</a>
-    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-links"><i></i><i></i></button>
+    <div class="site-nav">
+  <a class="brand" href="index.html" aria-label="Hien Tran, home">
+    <span class="mark" aria-hidden="true"><img class="m1" src="img/v4/7aba74a76d042236.svg?v=1229" alt=""><img class="m2" src="img/v4/83e0dac33cfafb69.svg?v=1229" alt=""><img class="m3" src="img/v4/1ba49f313774a4bc.svg?v=1229" alt=""></span><b>Hien Tran</b>
+  </a>
+  <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-links"><i></i><i></i></button>
   <nav class="links" id="site-links" aria-label="Main">
-      <a href="#work">Work</a><a href="about.html">About</a><a href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Resume</a>
-      <a class="pill" href="#contact">Contact</a>
-    </nav>
+    <a class="nav-link" href="#work">Work</a>
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link" href="https://drive.google.com/drive/folders/1LUWSaE70cYAJcHVhxnjsX6OTI8yURgBm?usp=sharing" target="_blank" rel="noopener">Resume</a>
+    <a class="pill" href="#contact">Contact</a>
+  </nav>
+</div>
     <h1 class="heroline"><em>Hi, I’m Hien,</em><br>a research-driven<br>UX Designer.</h1>
     <p class="herosub">I bring people, product thinking, and design together to turn complex problems into products that work for real users.</p>
     <a class="cue" href="#work">Selected work <span>↓</span></a>

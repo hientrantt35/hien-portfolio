@@ -3,29 +3,12 @@
    About and case studies, loaded after css/v4.css. Home has its own sheet: css/home-mobile.css.
    Sizes come from the DS 12/27 "Layout" collection, Mobile mode, and the DS/Mobile text styles.
    ========================================================= */
-.menu-btn,.all-work,.rail-dots{display:none}
+.all-work,.rail-dots{display:none}
 .rail-m{display:contents}
 
 @media (max-width:640px){
   :root{--layout-margin:24px;--layout-gutter:16px;--layout-chapter:112px;--layout-section:40px;--chapter:112px;--bg-m:#F5F6F8;--ease-m:cubic-bezier(.22,1,.36,1)}
   html{scroll-padding-top:0}
-
-  /* ---------- menu ---------- */
-  .menu-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:absolute;right:16px;top:10px;z-index:31;width:44px;height:44px;padding:0;border:0;background:none;color:#1C2240;cursor:pointer;-webkit-tap-highlight-color:transparent}
-  .menu-btn i{display:block;width:24px;height:2px;border-radius:1px;background:currentColor;transition:transform .35s var(--ease-m)}
-  .menu-open .menu-btn i:first-child{transform:translateY(5px) rotate(45deg)}
-  .menu-open .menu-btn i:last-child{transform:translateY(-5px) rotate(-45deg)}
-  .site-nav{height:64px}
-  .site-nav .links{position:fixed;inset:0;z-index:29;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;padding:112px 24px 40px;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .25s,visibility 0s .25s;
-    background:linear-gradient(var(--bg-m),rgba(245,246,248,0)) 0 calc(100% - 290px)/100% 40px no-repeat,url(../img/footer_art.jpg) right -170px bottom 0/auto 315px no-repeat,var(--bg-m)}
-  .menu-open .site-nav .links{visibility:visible;opacity:1;transition:opacity .25s}
-  .site-nav .links a{display:block;height:auto;margin:0;padding:0;border-radius:0;background:none;color:#1C2240;font:700 40px/1.04 "Host Grotesk",system-ui,sans-serif;letter-spacing:-.02em;text-transform:none;text-decoration-thickness:2px}
-  .site-nav .links .pill:hover{background:none}
-  .menu-open{overflow:hidden}
-  .site-nav .brand{z-index:30}
-  .brand{left:24px;top:10px;gap:0}
-  .brand .mark{zoom:.74}
-  .brand b{font:400 20px/1.4 var(--font-voice);letter-spacing:0;margin-left:6px}
 
   /* ---------- footer: half a phone screen, petals right under the buttons ---------- */
   .footer{height:auto;min-height:422px;padding:0;background:url(../img/footer_art.jpg) right -64px bottom -4px/max(454px,calc(100vw + 64px)) auto no-repeat,var(--bg-m)}
@@ -206,4 +189,4 @@
   .cs .footer{margin-top:-32px}
 }
 @media (max-width:350px){.cs-hero{--s:.78;--dh:294px}.cs:not(.honda) .cs-hero{--s:.57;--dh:185px}.upwell .cs-hero{--s:.567;--dh:153px}}
-@media (max-width:640px) and (prefers-reduced-motion:reduce){.menu-btn i,.links,.rail-dots i{transition:none!important}}
+@media (max-width:640px) and (prefers-reduced-motion:reduce){.rail-dots i{transition:none!important}}
