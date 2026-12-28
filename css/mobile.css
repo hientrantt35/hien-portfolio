@@ -1,0 +1,209 @@
+/* =========================================================
+   Mobile (up to 640px) · Figma "… · Mobile 390 (Proposed)", page "Final check · Dec 24"
+   About and case studies, loaded after css/v4.css. Home has its own sheet: css/home-mobile.css.
+   Sizes come from the DS 12/27 "Layout" collection, Mobile mode, and the DS/Mobile text styles.
+   ========================================================= */
+.menu-btn,.all-work,.rail-dots{display:none}
+.rail-m{display:contents}
+
+@media (max-width:640px){
+  :root{--layout-margin:24px;--layout-gutter:16px;--layout-chapter:112px;--layout-section:40px;--chapter:112px;--bg-m:#F5F6F8;--ease-m:cubic-bezier(.22,1,.36,1)}
+  html{scroll-padding-top:0}
+
+  /* ---------- menu ---------- */
+  .menu-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:absolute;right:16px;top:10px;z-index:31;width:44px;height:44px;padding:0;border:0;background:none;color:#1C2240;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menu-btn i{display:block;width:24px;height:2px;border-radius:1px;background:currentColor;transition:transform .35s var(--ease-m)}
+  .menu-open .menu-btn i:first-child{transform:translateY(5px) rotate(45deg)}
+  .menu-open .menu-btn i:last-child{transform:translateY(-5px) rotate(-45deg)}
+  .site-nav{height:64px}
+  .site-nav .links{position:fixed;inset:0;z-index:29;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;padding:112px 24px 40px;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .25s,visibility 0s .25s;
+    background:linear-gradient(var(--bg-m),rgba(245,246,248,0)) 0 calc(100% - 290px)/100% 40px no-repeat,url(../img/footer_art.jpg) right -170px bottom 0/auto 315px no-repeat,var(--bg-m)}
+  .menu-open .site-nav .links{visibility:visible;opacity:1;transition:opacity .25s}
+  .site-nav .links a{display:block;height:auto;margin:0;padding:0;border-radius:0;background:none;color:#1C2240;font:700 40px/1.04 "Host Grotesk",system-ui,sans-serif;letter-spacing:-.02em;text-transform:none;text-decoration-thickness:2px}
+  .site-nav .links .pill:hover{background:none}
+  .menu-open{overflow:hidden}
+  .site-nav .brand{z-index:30}
+  .brand{left:24px;top:10px;gap:0}
+  .brand .mark{zoom:.74}
+  .brand b{font:400 20px/1.4 var(--font-voice);letter-spacing:0;margin-left:6px}
+
+  /* ---------- footer: half a phone screen, petals right under the buttons ---------- */
+  .footer{height:auto;min-height:422px;padding:0;background:url(../img/footer_art.jpg) right -64px bottom -4px/max(454px,calc(100vw + 64px)) auto no-repeat,var(--bg-m)}
+  .footer .stage{display:none}
+  .footer .signoff{position:relative;left:auto;top:auto;display:block;max-width:none;padding:40px 24px 121px}
+  .footer .signoff h2{font-size:clamp(38px,12.3vw,48px);line-height:1.1;letter-spacing:-.01em}
+  .footer .signoff p{width:auto;margin-top:16px;font-size:16px;line-height:1.5;color:#3B4166}
+  .footer .actions{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:16px}
+  .btn.fill{height:56px;padding:0 28px;background:#fff;font-size:16px;gap:8px}
+  .footer .btn:not(.fill){min-height:44px}
+
+  /* =========================================================
+     About
+     ========================================================= */
+  .about-hero{padding-top:64px}
+  .about-hero .billboard{display:block;aspect-ratio:auto!important;overflow:visible;background:var(--color-bg-subtle);container-type:normal}
+  .billboard::before{content:"";display:block;height:calc(100vw*410/390);background:var(--color-field-lime)}
+  .about-hero .billboard .l{--b:calc(100vw*410/390/894);display:block;position:absolute;left:calc(var(--x)*var(--b) - 2px);top:calc(var(--y)*var(--b));width:calc(var(--iw)*var(--b));height:calc(var(--ih)*var(--b));aspect-ratio:auto;transform:translate(-50%,-50%)}
+  .about-hero{overflow:hidden}
+  .about-hero .billboard .copy{padding:40px 24px;background:var(--color-bg-subtle);z-index:2}
+  .billboard h1{font-size:40px;line-height:1.04;letter-spacing:-.02em}
+  .billboard .bio{gap:16px;margin-top:24px;font-size:16px;line-height:1.5}
+  .about main{margin-top:80px;gap:0}
+  .about .block{gap:24px;padding:0 24px}
+  .about .words{margin-top:112px;padding-bottom:80px}
+  .about .words .quotes{padding:0;gap:32px}
+  .jobs{gap:0;width:100%}
+  .jobs li,.jobs li.wrapped{display:block;min-height:0;padding:16px 0;border-color:var(--color-border-hairline);line-height:1.5}
+  .jobs .who{display:block}
+  .jobs .yr,.jobs .what,.jobs .role{display:block;width:auto}
+  .jobs .yr{font:500 12px/16px var(--font-text);letter-spacing:.06em;color:var(--color-text-caption)}
+  .jobs .what{margin-top:4px;font:500 16px/1.5 var(--font-text)}
+  .jobs .role{margin-top:4px;font-size:16px;line-height:1.5}
+  .quotes q{display:block;font-size:24px;line-height:1.35;letter-spacing:-.01em}
+  .quotes cite{margin-top:12px}
+
+  /* =========================================================
+     Case studies: type and rhythm
+     ========================================================= */
+  .cs main,.honda main{gap:112px;margin-top:80px}
+  .wide,.s3,.lead{max-width:none;width:auto;margin-left:24px;margin-right:24px}
+  .cs main>.wide,.cs main>.lead{width:calc(100% - 48px)}
+  .s3wrap .s3{align-self:stretch}
+  .cs .h-section{font-size:32px;line-height:1.12;letter-spacing:-.01em}
+  .cs .body-l{font-size:16px;line-height:1.5}
+  .lead,.statement{font-size:24px;line-height:1.33;letter-spacing:-.01em}
+  .overview{flex-wrap:wrap;gap:24px 16px;padding-top:0}
+  .fact{flex:0 0 calc(50% - 8px)}
+  .cs main>.lead{margin-top:-72px}
+  .prose,.s2 .prose,.s3 .prose,.s1 .prose,.upwell .chapter .prose{gap:16px!important}
+  .prose .body,.s5 .body{gap:16px}
+  .chapter,.upwell .chapter,.honda .ch2,.honda .ch3,.honda #my-vehicle.ch2,.s1,.s4,.s3wrap,.upwell .tp{gap:40px}
+  .page-art,.s1 .bg,.s3wrap [aria-hidden=true].l,.s3>[aria-hidden=true]{display:none}
+  .cs .s5,.honda .s5{gap:16px;padding:0 24px}
+  .points,.ch-split.even .points{gap:20px}
+  .points h4,.steps-live h4,.mcard h4{margin-bottom:4px}
+
+  /* ---------- hero: title first, device under it, petals along the bottom ---------- */
+  .cs-hero{display:flow-root;overflow:hidden;padding-bottom:calc(40px + var(--dh) + var(--gap-b));--dh:352px;--gap-b:130px;--s:.933;--cx:1057;--cy:505;--drop:0px}
+  .cs-hero .title,.honda .cs-hero .title,.upwell .cs-hero .title{position:relative;left:auto;top:auto;width:auto;margin:104px 24px 0;gap:16px}
+  .cs-hero h1,.honda .cs-hero h1,.upwell .cs-hero h1{font:700 clamp(33px,10.25vw,40px)/1.04 var(--font-voice);letter-spacing:-.02em}
+  .cs-hero .stage{position:absolute;left:auto;right:0;bottom:calc(-1 * var(--drop));width:907.2px;height:591px;aspect-ratio:auto;overflow:visible}
+  .cs-hero .stage .l.box{
+    left:calc(907.2px - 50vw + (var(--x) - var(--cx))*var(--s)*.6px);
+    top:calc(591px - var(--drop) - var(--gap-b) - var(--dh)/2 + (var(--y) - var(--cy))*var(--s)*.6px);
+    transform:translate(-50%,-50%) rotate(var(--r,0deg)) scale(var(--s))}
+  .cs:not(.honda) .cs-hero{--dh:221px;--gap-b:200px;--s:.683;--cx:1016.6;--cy:458.5;--drop:64px}
+  .upwell .cs-hero{--dh:192px;--gap-b:200px;--s:.7125;--cx:983;--cy:452;--drop:64px}
+
+  /* ---------- swipe rails: each phone travels with its own step ---------- */
+  .rail-m,.imp .figrow{display:grid;grid-auto-flow:column dense;grid-auto-columns:max-content;justify-content:start;column-gap:16px;margin:0 -24px;padding:16px 24px 24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .rail-m::-webkit-scrollbar,.imp .figrow::-webkit-scrollbar{display:none}
+  .rail-m>*{display:contents}
+  .rail-m .phone,.imp .figrow>.fig{scroll-snap-align:start}
+  .rail-m{grid-auto-columns:224px;row-gap:16px;align-items:start}
+  .rail-m .phone,.rail-m .qr-grid .phone{--pw:224px!important;--ph:466px!important;width:224px;grid-row:1;justify-self:start}
+  .rail-m .where{grid-row:2}
+  .rail-m .step,.rail-m .safeguard,.rail-m .qstep{grid-row:3;width:auto!important;min-height:0;height:auto;padding:0;border:0;gap:4px;justify-content:flex-start}
+  .rail-m .step *,.rail-m .safeguard>:not(.tag),.rail-m .qstep>:not(.tag){width:auto}
+  .rail-m .step .t,.rail-m .qstep .t,.rail-m .safeguard h4,.rail-m .qstep.key h4{font:500 18px/1.4 var(--font-text)}
+  .rail-m .tag{margin-bottom:8px;letter-spacing:.04em}
+  .rail-m .phone.empty{display:flex;align-items:center;justify-content:center;border-radius:24px;background:var(--color-field-lav)}
+  .rail-m .phone.empty::before{content:"05";font:500 56px/1 var(--font-friendly);letter-spacing:-.02em;color:var(--color-text-primary)}
+  .s3-steps{padding:0 24px;display:flex;flex-direction:column}
+  .rail-dots{display:flex;gap:8px;margin-top:-24px}
+  .s3-steps .rail-dots{margin-top:16px}
+  .rail-dots i{width:8px;height:8px;border-radius:4px;background:var(--color-border-hairline);transition:width .3s var(--ease-m),background .3s}
+  .rail-dots i.on{width:24px;background:var(--color-text-primary)}
+  .keynote{margin-top:40px;padding:24px;border-radius:24px;background:var(--color-field-lime-soft)}
+  .keynote p{width:auto;color:var(--color-text-primary)}
+
+  /* ---------- Aeon ---------- */
+  .cs .s2{padding:0 24px}
+  .menu-viz{gap:40px;padding-top:40px;align-items:stretch}
+  .user-first{gap:16px;padding:20px;border-width:1px}
+  .viz-title h4{font-size:24px;line-height:1.25;white-space:normal}
+  .screens{align-items:stretch;gap:16px}
+  .mini{width:auto}
+  .then{height:auto;transform:none;align-items:center}
+  .then img{width:40px;height:10px;margin:15px 0;transform:rotate(90deg)}
+  .constraint{display:none}
+  .shipped{gap:24px;padding:0}
+  .pins-wrap{align-items:center;gap:32px}
+  .callouts{align-self:stretch;gap:12px}
+  .s4 .text{gap:16px;padding:0 24px}
+  .shots{display:grid;grid-template-columns:1fr 1fr;gap:32px 16px;padding:0 24px}
+  .shots figure{gap:8px}
+  .shots .fld{height:calc((50vw - 32px)*2.06)}
+  .shots .phone{--pw:calc((50vw - 32px)*.94)!important;--ph:calc((50vw - 32px)*1.958)!important;top:calc((50vw - 32px)*.05);margin-left:calc(var(--pw)/-2)}
+
+  /* ---------- Honda ---------- */
+  .process{gap:40px}
+  .phases{gap:32px}
+  .phase{padding-top:16px}
+  .phase h3{font-size:24px;line-height:1.25}
+  .problems{display:flex;flex-direction:column;gap:40px}
+  .pcards{gap:0}
+  .pcards li{flex-direction:row;gap:16px;padding:20px 0;border-top:1px solid var(--color-border-hairline);font-size:24px;line-height:1.25}
+  .pcards span{flex:none;width:56px;font:400 36px/1.2 var(--font-voice);letter-spacing:-.01em}
+  .belief,.belief .b{gap:16px}
+  .belief{gap:40px}
+  .q,.honda .q{padding:24px}
+  .q .qh{font-size:24px;line-height:1.25}
+  .q .qt,.honda .q .qt{font-size:24px;line-height:1.35}
+  .reel{gap:32px;align-items:stretch}
+  .reel .fig{align-self:center}
+  .imp,.honda .imp{gap:40px}
+  .imp .figrow>.fig{--fw:270px!important}
+  .imp .fig .field{padding:16px 0 32px}
+  .imp .fpin{width:24px;height:24px;font-size:12px;top:calc(16px + var(--fw)*.76*var(--py)/230.4)}
+  .imp .figrow+.rail-dots{margin-top:-40px}
+  .changes .figrow{display:flex;justify-content:center}
+  .changes .figrow>.fig,.ch-split .fig{--fw:300px!important}
+  .ch-split .fig .field,.reel .fig .field{padding:16px 0}
+  .accept{gap:16px;padding:24px}
+  .accept h3{font-size:24px;line-height:1.25}
+  .accept .label,.accept .body-l{color:var(--color-text-primary)}
+  .accept .dash li{padding:12px 0;border:0;border-top:1px solid var(--color-border-strong);font-size:16px;color:var(--color-text-primary)}
+  .accept .dash li::before{content:none}
+
+  /* ---------- Upwell ---------- */
+  .lead-block.hmw{padding:40px 24px;align-items:flex-start;text-align:left}
+  .lead-block.hmw .statement{font-size:24px;line-height:1.33}
+  .lead-block.hmw::after{right:-14%;top:-24%;width:46%;height:44%}
+  .upwell .ttp{gap:80px}
+  .tp h3{font-size:28px;line-height:1.14}
+  .pq{padding-left:16px;border-left-width:3px}
+  .pq p{font-size:24px;line-height:1.35}
+  .upwell .ba{display:grid;align-items:start;grid-template-columns:1fr 1fr;gap:32px 16px}
+  .ba .arr{display:none}
+  .ba>.fig{--fw:calc((50vw - 32px)*1.23)!important;width:100%;min-width:0}
+  .ba>.fig .field{width:var(--fw);margin:0 calc((100% - var(--fw))/2)}
+  .upwell .ba .fig{margin-top:0}
+  .upwell .ba>.fig .field{padding:0}
+  .upwell .ba .fig figcaption{margin-top:0;color:var(--color-text-caption)}
+  .motion{gap:32px}
+  .learned{gap:40px}
+  .motion-grid{gap:32px}
+  .mcard{gap:16px}
+  .mvid,.video-block video{border-radius:12px}
+  .mvid .chip{left:12px;bottom:12px}
+
+  /* ---------- More works: compact cards, whole card is the link ---------- */
+  .cs .more{gap:24px;margin:0;padding:0 24px}
+  .cards{gap:16px}
+  .cards .card{position:relative;flex:none;flex-direction:row;gap:0;height:174px;padding:12px;border-radius:24px;background:var(--color-bg-subtle);overflow:hidden}
+  .cards .card .stage{flex:none;width:204.6px;height:151px;aspect-ratio:auto;margin:0 -31.5px 0 -53.1px;clip-path:inset(0 31.5px 1px 53.1px round 12px)}
+  .cards a[href^="upwell"] .stage{margin:0 -41.5px 0 -43.1px;clip-path:inset(0 41.5px 1px 43.1px round 12px)}
+  .cards a.card .pj-text{flex:1;min-width:0;width:auto;padding:0 0 0 16px}
+  .cards .num,.cards .desc,.cards .client{display:none}
+  .cards .head{gap:8px;padding:0}
+  .cards .pj-text .kind{font-size:12px;line-height:16px}
+  .cards .pj-text h3{font-size:28px;line-height:1.15;letter-spacing:-.01em}
+  .cards .pj-text .title-row .arrow-btn{position:absolute;right:16px;bottom:12px;top:auto;margin:0;width:48px;height:48px}
+  .cards .pj-text .title-row .last{white-space:normal}
+  .all-work{display:flex;align-items:center;justify-content:center;height:48px;margin-top:-8px;border:1px solid var(--color-border-strong);border-radius:999px;font:500 16px/1.5 var(--font-text);color:var(--color-text-primary)}
+  .all-work:active{background:var(--color-accent-tag)}
+  .cs .footer{margin-top:-32px}
+}
+@media (max-width:350px){.cs-hero{--s:.78;--dh:294px}.cs:not(.honda) .cs-hero{--s:.57;--dh:185px}.upwell .cs-hero{--s:.567;--dh:153px}}
+@media (max-width:640px) and (prefers-reduced-motion:reduce){.menu-btn i,.links,.rail-dots i{transition:none!important}}

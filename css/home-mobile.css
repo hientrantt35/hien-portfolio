@@ -1,0 +1,61 @@
+/* =========================================================
+   Home on phones and small tablets (up to 832px, where the 1512 canvas stops shrinking)
+   Figma "Home 12/28 · Mobile 390 (Proposed)". Loaded after Home's inline styles.
+   Menu and footer mirror css/mobile.css (About, case studies).
+   ========================================================= */
+.menu-btn{display:none}
+@media (max-width:832px){
+  :root{--bg-m:#F5F6F8;--ease-m:cubic-bezier(.22,1,.36,1)}
+  /* ---------- menu ---------- */
+  .menu-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:absolute;right:16px;top:10px;z-index:31;width:44px;height:44px;padding:0;border:0;background:none;color:#1C2240;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .menu-btn i{display:block;width:24px;height:2px;border-radius:1px;background:currentColor;transition:transform .35s var(--ease-m)}
+  .menu-open .menu-btn i:first-child{transform:translateY(5px) rotate(45deg)}
+  .menu-open .menu-btn i:last-child{transform:translateY(-5px) rotate(-45deg)}
+  .page .links{position:fixed;inset:0;z-index:29;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:20px;padding:112px 24px 40px;overflow-y:auto;visibility:hidden;opacity:0;transition:opacity .25s,visibility 0s .25s;
+    background:linear-gradient(var(--bg-m),rgba(245,246,248,0)) 0 calc(100% - 290px)/100% 40px no-repeat,url(../img/footer_art.jpg) right -170px bottom 0/auto 315px no-repeat,var(--bg-m)}
+  .menu-open .page .links{visibility:visible;opacity:1;transition:opacity .25s}
+  .page .links a{display:block;height:auto;margin:0;padding:0;border-radius:0;background:none;color:#1C2240;font:700 40px/1.04 "Host Grotesk",system-ui,sans-serif;letter-spacing:-.02em;text-transform:none;text-decoration-thickness:2px}
+  .page .links .pill:hover{background:none}
+  .menu-open{overflow:hidden}
+  .menu-open .hero{z-index:50}
+  .page .logo,.page .brand{z-index:30}
+
+  /* ---------- footer: half a phone screen, petals right under the buttons ---------- */
+  .page .foot{height:auto;min-height:422px;padding:0;background:url(../img/footer_art.jpg) right -64px bottom -4px/max(454px,calc(100vw + 64px)) auto no-repeat,var(--bg-m)}
+  .page .signoff{position:relative;left:auto;top:auto;display:block;max-width:none;padding:40px 24px 121px}
+  .page .signoff h2{font-size:clamp(38px,12.3vw,48px);line-height:1.1;letter-spacing:-.01em}
+  .page .signoff p{width:auto;margin-top:16px;font-size:16px;line-height:1.5;color:#3B4166}
+  .page .actions{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:16px}
+  .page .btn-c{height:56px;padding:0 28px;background:#fff;font-size:16px;gap:8px}
+  .page .btn-t{min-height:44px;font-size:16px;gap:8px}
+  .page .arrow{width:16px;height:16px}
+
+  /* =========================================================
+     Home
+     ========================================================= */
+  .page{width:100%}
+  :root:has(.page){font-size:calc(100vw / 765)}
+  .page .hero{display:flex;flex-direction:column;justify-content:flex-end;height:auto;min-height:max(664px,min(100svh,844px));padding:80px 24px 383px;
+    background:linear-gradient(var(--bg-m),rgba(245,246,248,0)) 0 calc(100% - 553px)/100% 56px no-repeat,url(../img/hero_art.jpg) right -117px bottom 0/max(937px,calc(100vw + 120px)) auto no-repeat,var(--bg-m)}
+  .page .logo{left:24px;top:10px;width:40px;height:43px}
+  .page .logo .m1{left:4.05px;top:3.5px;width:31.8px;height:35.5px}
+  .page .logo .m2{left:2.8px;top:4.55px;width:25px;height:25px}
+  .page .logo .m3{left:14.7px;top:17px;width:14.6px;height:11px}
+  .page .brand{left:70px;top:10px;padding:8px 0;font:400 20px/28px "Host Grotesk";letter-spacing:0}
+  .page .heroline{position:static;width:auto;font-size:clamp(33px,10.25vw,40px);line-height:1.04}
+  .page .herosub{position:static;width:auto;margin-top:20px;font-size:16px;line-height:1.5}
+  .page .cue{top:auto;bottom:12px;padding:12px 0;border:0;font-size:12px}
+  .only-wide{display:none}
+  .page .work{width:100%;gap:80px;padding:40px 0 80px;background:var(--bg-m)}
+  .page .pj{height:auto;padding-top:856rem;overflow:hidden;background:none}
+  .page .pj .ov,.page .pj .pic,.page .pj .dev{translate:-460rem 31rem}
+  .page .pj .pj-text,.page .pj:nth-child(2n) .pj-text{position:relative;left:auto;top:auto;width:auto;padding:24px 24px 0;background:none}
+  .page .pj-text .num{padding:0;font-size:36px;line-height:1.2}
+  .page .pj-text .kind{margin-top:8px;font-size:12px;line-height:16px}
+  .page .pj-text .title-row{margin:8px 0;gap:16px}
+  .page .pj-text h3{max-width:none;font-size:28px;line-height:1.15;letter-spacing:-.01em}
+  .page .arrow-btn{width:48px;height:48px;border-width:1px}
+  .page .pj-text .desc{width:auto;font:400 16px/1.5 "Be Vietnam Pro"}
+
+}
+@media (max-width:832px) and (prefers-reduced-motion:reduce){.menu-btn i,.links{transition:none!important}}
